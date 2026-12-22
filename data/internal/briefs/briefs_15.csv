@@ -1,0 +1,101 @@
+claim_id,vehicle_type,incident_type,incident_severity,incident_hour,dashcam_footage_available,police_report_available,photo_evidence_available,narrative_issue
+CLM00012,SUV,Multi-vehicle collision,Moderate,20,1,1,1,none
+CLM00397,Hatchback,Single-vehicle accident,Minor,7,0,0,1,none
+CLM00285,SUV,Multi-vehicle collision,Moderate,6,0,1,1,none
+CLM01067,SUV,Parked vehicle damage,Minor,10,0,1,0,none
+CLM01192,SUV,Multi-vehicle collision,Moderate,17,0,1,1,none
+CLM01745,Hatchback,Parked vehicle damage,Moderate,18,0,1,1,none
+CLM00691,Hatchback,Multi-vehicle collision,Moderate,23,0,1,1,none
+CLM01753,Sedan,Multi-vehicle collision,Major,15,0,1,1,none
+CLM01876,Hatchback,Multi-vehicle collision,Moderate,14,1,1,1,none
+CLM00690,Sedan,Parked vehicle damage,Minor,14,0,1,1,none
+CLM00852,Sedan,Parked vehicle damage,Minor,4,0,1,1,none
+CLM00160,Sedan,Multi-vehicle collision,Major,10,0,1,1,none
+CLM00896,MPV,Single-vehicle accident,Major,10,0,1,1,none
+CLM01576,SUV,Parked vehicle damage,Moderate,14,0,1,1,none
+CLM00258,Hatchback,Single-vehicle accident,Minor,5,0,1,1,none
+CLM00336,SUV,Parked vehicle damage,Minor,14,0,0,0,none
+CLM01880,Sedan,Multi-vehicle collision,Minor,16,0,1,1,none
+CLM01040,SUV,Multi-vehicle collision,Minor,13,1,1,1,none
+CLM00516,Sedan,Single-vehicle accident,Moderate,10,0,1,1,none
+CLM01349,Hatchback,Multi-vehicle collision,Major,8,0,1,1,none
+CLM01016,Sedan,Multi-vehicle collision,Moderate,15,1,1,1,none
+CLM00769,SUV,Single-vehicle accident,Moderate,0,0,1,1,none
+CLM01747,Sedan,Multi-vehicle collision,Moderate,8,1,1,1,severity_mismatch
+CLM00762,SUV,Multi-vehicle collision,Moderate,6,1,1,1,none
+CLM01247,Hatchback,Multi-vehicle collision,Moderate,6,0,1,0,none
+CLM01204,Sedan,Parked vehicle damage,Minor,7,1,0,1,temporal_inconsistency
+CLM01468,SUV,Single-vehicle accident,Minor,22,1,1,1,none
+CLM01984,Sedan,Single-vehicle accident,Moderate,21,1,1,1,none
+CLM00522,Sedan,Multi-vehicle collision,Minor,8,1,1,1,none
+CLM00023,Hatchback,Multi-vehicle collision,Moderate,16,0,1,1,none
+CLM00357,Hatchback,Parked vehicle damage,Minor,8,0,1,0,none
+CLM01278,Sedan,Multi-vehicle collision,Major,17,0,1,1,none
+CLM01313,Sedan,Multi-vehicle collision,Moderate,11,1,1,1,none
+CLM01683,Hatchback,Multi-vehicle collision,Major,7,1,1,1,none
+CLM00341,MPV,Vandalism,Minor,20,0,1,1,none
+CLM00432,MPV,Multi-vehicle collision,Major,9,1,1,1,none
+CLM00474,Hatchback,Single-vehicle accident,Minor,20,1,1,1,none
+CLM00218,Sedan,Multi-vehicle collision,Moderate,18,0,1,1,none
+CLM00912,Hatchback,Multi-vehicle collision,Moderate,15,1,1,1,none
+CLM01228,Luxury,Parked vehicle damage,Minor,8,0,0,1,none
+CLM01597,Sedan,Multi-vehicle collision,Major,15,1,1,1,none
+CLM01012,Luxury,Multi-vehicle collision,Major,13,1,1,1,none
+CLM01950,SUV,Multi-vehicle collision,Minor,17,0,1,1,none
+CLM00094,SUV,Parked vehicle damage,Minor,22,0,1,1,none
+CLM01009,SUV,Multi-vehicle collision,Moderate,8,1,1,1,none
+CLM01071,Hatchback,Vandalism,Minor,23,1,1,1,none
+CLM01093,SUV,Multi-vehicle collision,Moderate,6,0,1,1,none
+CLM01915,Hatchback,Parked vehicle damage,Minor,21,0,1,1,none
+CLM01309,SUV,Single-vehicle accident,Major,13,0,1,1,none
+CLM00697,SUV,Vandalism,Moderate,11,0,1,1,none
+CLM01828,Sedan,Single-vehicle accident,Minor,1,1,1,1,none
+CLM00997,MPV,Single-vehicle accident,Minor,14,1,1,0,none
+CLM00154,Sedan,Single-vehicle accident,Major,12,0,1,1,none
+CLM01100,MPV,Single-vehicle accident,Minor,12,1,1,1,severity_mismatch
+CLM01719,Sedan,Parked vehicle damage,Minor,11,1,1,1,severity_mismatch
+CLM01998,Sedan,Multi-vehicle collision,Moderate,19,0,0,1,none
+CLM00790,Hatchback,Single-vehicle accident,Moderate,7,1,1,1,none
+CLM00581,Hatchback,Vandalism,Minor,8,0,1,1,none
+CLM00704,SUV,Parked vehicle damage,Minor,18,0,1,0,severity_mismatch
+CLM01213,SUV,Multi-vehicle collision,Minor,9,1,1,1,none
+CLM01296,Sedan,Multi-vehicle collision,Moderate,16,0,1,1,none
+CLM01666,Hatchback,Parked vehicle damage,Minor,19,0,1,0,none
+CLM01261,Sedan,Vandalism,Minor,23,0,1,1,none
+CLM00488,Sedan,Multi-vehicle collision,Minor,16,0,1,1,none
+CLM00560,SUV,Parked vehicle damage,Minor,11,0,0,1,none
+CLM01142,SUV,Parked vehicle damage,Moderate,6,1,1,1,none
+CLM01120,Hatchback,Multi-vehicle collision,Moderate,16,1,1,1,none
+CLM00802,Hatchback,Parked vehicle damage,Minor,17,0,1,1,temporal_inconsistency
+CLM00513,Hatchback,Single-vehicle accident,Minor,9,0,1,1,none
+CLM00634,Sedan,Single-vehicle accident,Major,8,1,1,1,none
+CLM01922,Sedan,Multi-vehicle collision,Moderate,16,0,1,1,none
+CLM01788,Hatchback,Single-vehicle accident,Minor,7,0,1,1,none
+CLM01546,Sedan,Multi-vehicle collision,Moderate,4,1,1,1,temporal_inconsistency
+CLM01151,Sedan,Parked vehicle damage,Minor,18,0,1,1,none
+CLM00791,MPV,Multi-vehicle collision,Major,7,0,1,1,none
+CLM00117,SUV,Multi-vehicle collision,Minor,6,1,1,1,none
+CLM00741,Hatchback,Multi-vehicle collision,Moderate,13,1,1,0,none
+CLM01691,SUV,Vandalism,Minor,14,0,1,0,none
+CLM01082,Sedan,Multi-vehicle collision,Minor,14,1,1,1,none
+CLM00831,Hatchback,Multi-vehicle collision,Moderate,11,1,1,1,none
+CLM00120,MPV,Vandalism,Minor,5,0,1,1,temporal_inconsistency
+CLM00657,Sedan,Multi-vehicle collision,Moderate,17,0,0,1,none
+CLM01908,Sedan,Multi-vehicle collision,Minor,18,1,1,1,severity_mismatch
+CLM00636,SUV,Parked vehicle damage,Minor,17,0,0,0,temporal_inconsistency
+CLM00370,SUV,Single-vehicle accident,Minor,18,1,1,1,none
+CLM00269,Sedan,Multi-vehicle collision,Major,8,1,1,1,none
+CLM00656,Sedan,Single-vehicle accident,Major,16,0,0,1,none
+CLM00936,Sedan,Single-vehicle accident,Moderate,17,0,1,0,missing_details
+CLM00823,Sedan,Single-vehicle accident,Minor,18,0,1,1,none
+CLM00867,Sedan,Vandalism,Minor,23,0,1,1,none
+CLM00047,Hatchback,Parked vehicle damage,Minor,3,1,1,1,none
+CLM01374,Hatchback,Single-vehicle accident,Minor,17,0,0,1,none
+CLM01709,Sedan,Single-vehicle accident,Moderate,14,0,1,1,none
+CLM00992,Sedan,Single-vehicle accident,Minor,18,0,1,1,none
+CLM00877,MPV,Single-vehicle accident,Minor,11,1,1,1,none
+CLM00774,SUV,Single-vehicle accident,Minor,18,0,1,1,none
+CLM01220,Sedan,Vandalism,Minor,18,0,1,1,none
+CLM02000,SUV,Parked vehicle damage,Minor,16,0,1,1,none
+CLM00005,Hatchback,Single-vehicle accident,Minor,8,0,0,1,none
+CLM01004,Hatchback,Vandalism,Moderate,15,0,1,1,none
