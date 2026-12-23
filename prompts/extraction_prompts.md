@@ -1,47 +1,70 @@
-# AI Feature Extraction Prompts and Model Settings (Member 3)
+# Notebook 03 | Narrative feature extraction
 
-- **Input:** `claim_id` and `incident_description` columns from `data/interim/claims_cleaned.csv` (strictly excluding `is_fraud`, all structured columns, and `data/internal/`).
-- **Output:** `data/ai_features.csv` (`claim_id` + 4 AI-derived features).
-- **Missing descriptions:** 20 blank/missing descriptions bypass both models and are assigned `"Unclear"` across all four features.
+## Qwen/Qwen2.5-3B-Instruct
 
-## 1. Small Language Model (SLM) — Incident Type & Damage Severity
-- **Model:** `Qwen/Qwen2.5-3B-Instruct` (open-weight 3B instruction-tuned SLM run locally on Google Colab T4 GPU in `float16`, deterministic greedy decoding `do_sample=False`, `max_new_tokens=50`).
-- **Model selection note:** Zero-shot NLI (`MoritzLaurer/DeBERTa-v3-base-mnli-fever-anli`) was piloted first on 50 claims but severely under-predicted `Single-vehicle accident` and misclassified vandalism/pillar crashes into `Parked vehicle damage`. Switching to few-shot `Qwen/Qwen2.5-3B-Instruct` resolved the skew.
-- **System Prompt:**
+Float16, batch size 8. Input prefix: Claim description: 
 
-You classify Malaysian motor insurance claim descriptions into two fields using ONLY the text given.
+Average next-letter logits after aligning answer positions. Apply the evidence checks in Section 3.4. Missing narratives receive Unclear.
 
-Field 1 — ai_incident_type (choose exactly one):
-- "Multi-vehicle collision": The claimant's moving or stopped-in-traffic vehicle was hit by, bumped by, squeezed by, or collided with ANY other vehicle (a car, lorry, van, pickup, bus, or motorcycle). Even if only ONE other car is mentioned, 2 vehicles are involved so this is ALWAYS "Multi-vehicle collision".
-- "Single-vehicle accident": NO other vehicle hit the claimant. The claimant was driving or reversing alone and hit a stationary object (wall, pillar, kerb, pothole, divider, railing, post, tree) or skidded/overturned by themselves.
-- "Parked vehicle damage": The claimant's car was parked/unattended and sustained accidental or hit-and-run damage (e.g., dent with paint marks, bumper scraped while parked).
-- "Vandalism": Deliberate/malicious damage by a person (keying/scratching a long line on purpose, smashing windows with an object, spray-painting, slashing tyres).
-- "Unclear": Not enough information to determine how the incident happened.
+### ai_incident_type · order 1
 
-Field 2 — ai_damage_severity (choose exactly one):
-- "Minor": Light superficial damage only (light scratches, scuffs, paint chips, or a single small dent).
-- "Moderate": Panel or component damage (dented/badly dented doors, fender, boot, or tailgate; cracked/broken headlamp, tail lamp, or side mirror; bent rim; loose/cracked bumper) WITHOUT airbags deploying, crushed frame/roof, or towing.
-- "Major": Severe structural or extensive damage (crushed front/rear/boot/roof, deployed airbags, burst radiator, collapsed suspension/engine damage, overturned, multiple smashed windows + body damage, or vehicle had to be towed).
-- "Unclear": Damage extent is not clearly described.
+Classify how the claimant's vehicle was damaged. Use only the narrative.
+Multi-vehicle collision: another motor vehicle makes contact in traffic. Includes a car behind tapping the claimant in a queue, at a toll, at a red light or waiting to exit a garage. A motorcycle also counts.
+Single-vehicle accident: the claimant hits a fixed object, skids, rolls over or reverses into a pillar without hitting another vehicle. Driving into a parking bay is still driving.
+Parked vehicle damage: claimant already parked or left the vehicle and discovered accidental damage, even if another car reversed into it or a shopping cart struck it. A parking location alone is insufficient.
+Vandalism: deliberate acts against the car such as keying, slashing or smashing. This takes priority over being parked.
+Unclear: no cause can be inferred. Ignore damage severity. Do not infer a crash type from a location.
+Choose exactly one letter.
+A = Multi-vehicle collision
+B = Single-vehicle accident
+C = Parked vehicle damage
+D = Vandalism
+E = Unclear
 
-Examples:
-Text: "A car suddenly changed lanes and hit my front left side. Headlamp cracked and fender badly dented."
-JSON: {"ai_incident_type": "Multi-vehicle collision", "ai_damage_severity": "Moderate"}
+### ai_incident_type · order 2
 
-Text: "While reversing at the condo car park, I hit a concrete pillar and dented my rear door."
-JSON: {"ai_incident_type": "Single-vehicle accident", "ai_damage_severity": "Moderate"}
+Classify how the claimant's vehicle was damaged. Use only the narrative.
+Multi-vehicle collision: another motor vehicle makes contact in traffic. Includes a car behind tapping the claimant in a queue, at a toll, at a red light or waiting to exit a garage. A motorcycle also counts.
+Single-vehicle accident: the claimant hits a fixed object, skids, rolls over or reverses into a pillar without hitting another vehicle. Driving into a parking bay is still driving.
+Parked vehicle damage: claimant already parked or left the vehicle and discovered accidental damage, even if another car reversed into it or a shopping cart struck it. A parking location alone is insufficient.
+Vandalism: deliberate acts against the car such as keying, slashing or smashing. This takes priority over being parked.
+Unclear: no cause can be inferred. Ignore damage severity. Do not infer a crash type from a location.
+Choose exactly one letter.
+A = Parked vehicle damage
+B = Vandalism
+C = Unclear
+D = Multi-vehicle collision
+E = Single-vehicle accident
 
-Text: "Parked outside a shop; returned to find a small dent with white paint marks on my door."
-JSON: {"ai_incident_type": "Parked vehicle damage", "ai_damage_severity": "Minor"}
+### ai_damage_severity · order 1
 
-Text: "Someone smashed my windows and dented the roof outside my house at 2am."
-JSON: {"ai_incident_type": "Vandalism", "ai_damage_severity": "Major"}
+Classify physical damage only. Ignore the accident type, repair price and emotional language.
+Minor: superficial paint chips, light scuffs, scratches, or a small shallow dent alone.
+Moderate: a damaged door, substantial dent, broken mirror or light, bent rim, split bumper, loose panel or broken component. Several damaged panels or a door that sticks are still Moderate without severe evidence.
+Major: explicit structural collapse, crushed body or roof, deployed airbags, required towing, rollover, engine failure or damage, ruptured radiator, collapsed suspension, or multiple smashed windows with extensive additional damage.
+Unclear: no usable damage detail. Do not predict Major just because a collision sounded forceful.
+Choose exactly one letter.
+A = Minor
+B = Moderate
+C = Major
+D = Unclear
 
-Reply ONLY with valid JSON: {"ai_incident_type": "...", "ai_damage_severity": "..."}
+### ai_damage_severity · order 2
 
-## 2. Large Language Model (LLM) — Temporal Conflict & Missing Details
-- **Model:** `gemini-2.5-flash` via Google GenAI SDK (`temperature=0.0`, batch size 20, Pydantic-enforced JSON schema).
-- **System Instruction:**
+Classify physical damage only. Ignore the accident type, repair price and emotional language.
+Minor: superficial paint chips, light scuffs, scratches, or a small shallow dent alone.
+Moderate: a damaged door, substantial dent, broken mirror or light, bent rim, split bumper, loose panel or broken component. Several damaged panels or a door that sticks are still Moderate without severe evidence.
+Major: explicit structural collapse, crushed body or roof, deployed airbags, required towing, rollover, engine failure or damage, ruptured radiator, collapsed suspension, or multiple smashed windows with extensive additional damage.
+Unclear: no usable damage detail. Do not predict Major just because a collision sounded forceful.
+Choose exactly one letter.
+A = Major
+B = Unclear
+C = Minor
+D = Moderate
+
+## gemini-2.5-flash
+
+Temperature 0, up to 20 ID and description pairs per batch, JSON schema.
 
 You are an insurance claim text analyst reviewing motor vehicle claim descriptions submitted in Malaysia.
 Analyze ONLY the text provided for each claim. Do NOT assume fraud or guess unstated facts.

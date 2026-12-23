@@ -8,23 +8,23 @@ CLM01274,Single-vehicle accident,Moderate,No,No
 CLM00939,Vandalism,Major,No,No
 CLM01732,Multi-vehicle collision,Moderate,No,No
 CLM00066,Multi-vehicle collision,Major,No,No
-CLM01324,Single-vehicle accident,Minor,No,No
-CLM00057,Multi-vehicle collision,Minor,No,No
+CLM01324,Unclear,Moderate,No,No
+CLM00057,Multi-vehicle collision,Moderate,No,No
 CLM01293,Single-vehicle accident,Minor,No,No
-CLM01119,Multi-vehicle collision,Major,No,No
-CLM00585,Multi-vehicle collision,Moderate,No,No
+CLM01119,Single-vehicle accident,Major,No,No
+CLM00585,Multi-vehicle collision,Minor,No,No
 CLM00375,Single-vehicle accident,Minor,No,No
-CLM00276,Single-vehicle accident,Minor,No,No
+CLM00276,Parked vehicle damage,Minor,No,No
 CLM00747,Parked vehicle damage,Minor,Yes,No
 CLM00129,Vandalism,Minor,No,No
 CLM01647,Multi-vehicle collision,Moderate,No,No
-CLM01853,Vandalism,Minor,No,No
+CLM01853,Vandalism,Unclear,No,No
 CLM00675,Multi-vehicle collision,Moderate,No,No
-CLM01665,Multi-vehicle collision,Major,No,No
+CLM01665,Multi-vehicle collision,Moderate,No,No
 CLM01982,Parked vehicle damage,Minor,No,No
 CLM01084,Multi-vehicle collision,Major,No,No
-CLM01923,Single-vehicle accident,Minor,No,No
-CLM00100,Multi-vehicle collision,Major,No,No
+CLM01923,Unclear,Minor,No,No
+CLM00100,Multi-vehicle collision,Moderate,No,No
 CLM01180,Single-vehicle accident,Major,No,No
 CLM00965,Single-vehicle accident,Major,No,No
 CLM00793,Multi-vehicle collision,Major,No,No
@@ -33,19 +33,19 @@ CLM00629,Parked vehicle damage,Minor,No,No
 CLM00945,Multi-vehicle collision,Major,No,No
 CLM00573,Multi-vehicle collision,Moderate,No,No
 CLM00908,Single-vehicle accident,Major,No,No
-CLM01081,Single-vehicle accident,Minor,No,No
+CLM01081,Parked vehicle damage,Minor,No,No
 CLM00451,Multi-vehicle collision,Moderate,No,No
-CLM01610,Parked vehicle damage,Minor,No,No
+CLM01610,Unclear,Minor,No,No
 CLM01291,Multi-vehicle collision,Moderate,No,No
 CLM01079,Single-vehicle accident,Minor,No,No
-CLM00255,Single-vehicle accident,Major,No,No
+CLM00255,Single-vehicle accident,Moderate,No,No
 CLM00125,Unclear,Unclear,Unclear,Unclear
-CLM01928,Single-vehicle accident,Moderate,No,No
+CLM01928,Unclear,Moderate,No,No
 CLM00252,Parked vehicle damage,Minor,No,No
-CLM00586,Vandalism,Minor,No,No
-CLM01569,Parked vehicle damage,Minor,No,No
-CLM00825,Multi-vehicle collision,Major,No,No
-CLM00508,Vandalism,Major,No,No
+CLM00586,Vandalism,Unclear,No,No
+CLM01569,Unclear,Minor,No,No
+CLM00825,Unclear,Major,No,No
+CLM00508,Parked vehicle damage,Moderate,No,No
 CLM00890,Unclear,Unclear,Unclear,Unclear
 CLM00071,Parked vehicle damage,Moderate,No,No
 CLM01609,Multi-vehicle collision,Minor,No,No
@@ -55,100 +55,100 @@ CLM01451,Unclear,Unclear,Unclear,Unclear
 CLM00213,Parked vehicle damage,Minor,No,No
 CLM00910,Single-vehicle accident,Major,No,No
 CLM01742,Single-vehicle accident,Moderate,No,No
-CLM01245,Single-vehicle accident,Moderate,No,No
+CLM01245,Single-vehicle accident,Minor,No,No
 CLM01697,Vandalism,Minor,No,No
-CLM01183,Multi-vehicle collision,Major,No,No
-CLM00362,Single-vehicle accident,Minor,Yes,No
-CLM01474,Single-vehicle accident,Major,No,No
+CLM01183,Multi-vehicle collision,Moderate,No,No
+CLM00362,Multi-vehicle collision,Minor,Yes,No
+CLM01474,Single-vehicle accident,Moderate,No,No
 CLM00679,Multi-vehicle collision,Major,No,No
 CLM01622,Parked vehicle damage,Minor,No,No
 CLM01090,Parked vehicle damage,Minor,No,No
-CLM01988,Single-vehicle accident,Moderate,No,No
+CLM01988,Multi-vehicle collision,Moderate,No,No
 CLM01848,Multi-vehicle collision,Minor,No,No
 CLM00988,Multi-vehicle collision,Moderate,No,No
 CLM01513,Multi-vehicle collision,Major,No,No
 CLM00112,Parked vehicle damage,Minor,No,No
-CLM01488,Vandalism,Major,No,No
-CLM01454,Multi-vehicle collision,Minor,No,No
-CLM00384,Single-vehicle accident,Minor,No,No
-CLM01396,Parked vehicle damage,Minor,No,No
-CLM01055,Single-vehicle accident,Minor,No,No
+CLM01488,Vandalism,Moderate,No,No
+CLM01454,Multi-vehicle collision,Moderate,No,No
+CLM00384,Unclear,Minor,No,No
+CLM01396,Vandalism,Minor,No,No
+CLM01055,Unclear,Minor,No,No
 CLM00756,Parked vehicle damage,Minor,Yes,No
 CLM00325,Multi-vehicle collision,Major,No,No
 CLM01624,Parked vehicle damage,Minor,No,No
 CLM00788,Multi-vehicle collision,Moderate,No,No
-CLM00369,Parked vehicle damage,Minor,No,No
+CLM00369,Vandalism,Minor,No,No
 CLM01820,Multi-vehicle collision,Minor,No,No
-CLM00070,Single-vehicle accident,Minor,No,No
-CLM00858,Single-vehicle accident,Minor,No,No
+CLM00070,Unclear,Minor,No,No
+CLM00858,Vandalism,Minor,No,No
 CLM01484,Multi-vehicle collision,Minor,No,No
 CLM01556,Multi-vehicle collision,Moderate,No,No
 CLM01692,Parked vehicle damage,Minor,No,No
-CLM01475,Single-vehicle accident,Minor,No,No
-CLM01799,Single-vehicle accident,Moderate,No,No
+CLM01475,Multi-vehicle collision,Minor,No,No
+CLM01799,Parked vehicle damage,Moderate,No,No
 CLM00479,Parked vehicle damage,Minor,No,No
 CLM00282,Single-vehicle accident,Moderate,No,No
-CLM01648,Single-vehicle accident,Minor,No,No
-CLM01557,Single-vehicle accident,Minor,No,No
+CLM01648,Unclear,Minor,No,No
+CLM01557,Unclear,Minor,No,No
 CLM01730,Parked vehicle damage,Major,No,No
 CLM00211,Single-vehicle accident,Major,No,No
-CLM00298,Vandalism,Major,No,No
+CLM00298,Vandalism,Minor,No,No
 CLM01885,Multi-vehicle collision,Major,No,No
-CLM01834,Single-vehicle accident,Minor,No,No
+CLM01834,Unclear,Minor,No,No
 CLM00652,Multi-vehicle collision,Minor,No,Yes
-CLM01234,Single-vehicle accident,Minor,No,No
-CLM01503,Single-vehicle accident,Minor,No,No
+CLM01234,Multi-vehicle collision,Minor,No,No
+CLM01503,Unclear,Minor,No,No
 CLM01932,Single-vehicle accident,Major,No,No
-CLM00917,Multi-vehicle collision,Major,No,No
+CLM00917,Multi-vehicle collision,Moderate,No,No
 CLM00994,Multi-vehicle collision,Minor,No,No
 CLM00430,Multi-vehicle collision,Moderate,No,No
 CLM01371,Single-vehicle accident,Major,No,No
-CLM00240,Multi-vehicle collision,Major,No,No
+CLM00240,Multi-vehicle collision,Moderate,No,No
 CLM00880,Single-vehicle accident,Minor,No,No
-CLM00621,Single-vehicle accident,Moderate,No,No
+CLM00621,Multi-vehicle collision,Moderate,No,No
 CLM00257,Multi-vehicle collision,Minor,No,No
 CLM00612,Multi-vehicle collision,Moderate,No,No
-CLM00545,Single-vehicle accident,Minor,No,No
-CLM00772,Single-vehicle accident,Minor,No,Yes
-CLM01420,Multi-vehicle collision,Major,No,No
+CLM00545,Unclear,Minor,No,No
+CLM00772,Unclear,Minor,No,Yes
+CLM01420,Single-vehicle accident,Major,No,No
 CLM01042,Multi-vehicle collision,Moderate,No,No
 CLM01790,Single-vehicle accident,Minor,No,No
-CLM00760,Single-vehicle accident,Major,No,No
-CLM00383,Single-vehicle accident,Minor,No,No
+CLM00760,Single-vehicle accident,Moderate,No,No
+CLM00383,Unclear,Minor,No,No
 CLM01104,Multi-vehicle collision,Moderate,No,No
 CLM00974,Parked vehicle damage,Minor,No,No
-CLM00353,Multi-vehicle collision,Major,No,No
+CLM00353,Multi-vehicle collision,Moderate,No,No
 CLM01606,Multi-vehicle collision,Moderate,No,No
 CLM01826,Multi-vehicle collision,Moderate,No,No
 CLM01037,Parked vehicle damage,Minor,No,No
 CLM01108,Single-vehicle accident,Moderate,No,No
-CLM00495,Single-vehicle accident,Minor,No,No
-CLM00394,Single-vehicle accident,Moderate,No,No
+CLM00495,Multi-vehicle collision,Minor,No,No
+CLM00394,Parked vehicle damage,Moderate,No,No
 CLM01547,Multi-vehicle collision,Moderate,No,No
-CLM00465,Multi-vehicle collision,Major,No,No
-CLM00887,Parked vehicle damage,Major,No,No
+CLM00465,Multi-vehicle collision,Moderate,No,No
+CLM00887,Parked vehicle damage,Moderate,No,No
 CLM01194,Vandalism,Minor,No,No
 CLM00367,Multi-vehicle collision,Moderate,No,No
-CLM01894,Single-vehicle accident,Minor,No,No
+CLM01894,Vandalism,Minor,No,No
 CLM01874,Parked vehicle damage,Minor,No,No
-CLM00745,Multi-vehicle collision,Major,No,No
+CLM00745,Parked vehicle damage,Major,No,No
 CLM00530,Parked vehicle damage,Minor,No,No
 CLM00803,Multi-vehicle collision,Moderate,No,Yes
-CLM01224,Multi-vehicle collision,Major,No,No
-CLM01979,Multi-vehicle collision,Major,No,No
+CLM01224,Multi-vehicle collision,Moderate,No,No
+CLM01979,Multi-vehicle collision,Moderate,No,No
 CLM01906,Multi-vehicle collision,Minor,No,No
-CLM01700,Vandalism,Major,No,No
-CLM01545,Single-vehicle accident,Minor,No,No
-CLM01314,Multi-vehicle collision,Major,No,No
+CLM01700,Vandalism,Moderate,No,No
+CLM01545,Multi-vehicle collision,Moderate,No,No
+CLM01314,Multi-vehicle collision,Moderate,No,No
 CLM00307,Vandalism,Minor,No,No
 CLM01667,Multi-vehicle collision,Major,No,No
 CLM00863,Multi-vehicle collision,Minor,No,No
 CLM01567,Multi-vehicle collision,Minor,No,No
-CLM00531,Single-vehicle accident,Minor,No,No
+CLM00531,Unclear,Minor,No,No
 CLM00655,Multi-vehicle collision,Moderate,No,No
 CLM01260,Parked vehicle damage,Minor,No,No
 CLM00234,Vandalism,Minor,No,No
-CLM00121,Single-vehicle accident,Major,No,No
+CLM00121,Single-vehicle accident,Moderate,No,No
 CLM01698,Multi-vehicle collision,Moderate,Yes,No
 CLM00950,Parked vehicle damage,Minor,No,No
 CLM00618,Parked vehicle damage,Moderate,No,No
@@ -156,42 +156,42 @@ CLM01179,Multi-vehicle collision,Major,No,No
 CLM00308,Single-vehicle accident,Minor,No,No
 CLM00136,Unclear,Unclear,Unclear,Unclear
 CLM00555,Multi-vehicle collision,Minor,No,No
-CLM01674,Single-vehicle accident,Minor,No,Yes
-CLM00584,Single-vehicle accident,Minor,No,No
+CLM01674,Vandalism,Minor,No,Yes
+CLM00584,Vandalism,Minor,No,No
 CLM01641,Parked vehicle damage,Minor,No,No
-CLM00671,Single-vehicle accident,Major,No,No
+CLM00671,Single-vehicle accident,Moderate,No,No
 CLM00835,Multi-vehicle collision,Moderate,No,No
-CLM00110,Vandalism,Minor,No,No
-CLM01165,Multi-vehicle collision,Major,No,No
-CLM01960,Multi-vehicle collision,Major,No,No
-CLM01465,Multi-vehicle collision,Minor,No,No
+CLM00110,Vandalism,Unclear,No,No
+CLM01165,Single-vehicle accident,Major,No,No
+CLM01960,Multi-vehicle collision,Moderate,No,No
+CLM01465,Multi-vehicle collision,Moderate,No,No
 CLM01729,Multi-vehicle collision,Moderate,No,No
 CLM01243,Parked vehicle damage,Minor,No,No
 CLM00212,Multi-vehicle collision,Moderate,No,No
-CLM01768,Single-vehicle accident,Minor,No,No
+CLM01768,Multi-vehicle collision,Minor,No,No
 CLM01121,Single-vehicle accident,Major,No,No
 CLM00680,Multi-vehicle collision,Moderate,No,No
-CLM01951,Single-vehicle accident,Minor,No,No
+CLM01951,Vandalism,Minor,No,No
 CLM01839,Parked vehicle damage,Minor,No,No
 CLM00412,Parked vehicle damage,Minor,No,No
 CLM01325,Single-vehicle accident,Moderate,No,No
-CLM00783,Single-vehicle accident,Minor,No,No
-CLM01346,Single-vehicle accident,Moderate,No,No
-CLM00875,Single-vehicle accident,Major,No,No
+CLM00783,Unclear,Minor,No,No
+CLM01346,Unclear,Moderate,No,No
+CLM00875,Multi-vehicle collision,Moderate,No,No
 CLM01653,Multi-vehicle collision,Minor,No,No
-CLM01279,Vandalism,Major,No,No
+CLM01279,Vandalism,Moderate,No,No
 CLM00786,Single-vehicle accident,Moderate,No,No
 CLM01819,Parked vehicle damage,Minor,No,No
 CLM01199,Multi-vehicle collision,Moderate,No,No
-CLM00808,Single-vehicle accident,Moderate,No,No
+CLM00808,Multi-vehicle collision,Moderate,No,No
 CLM00713,Single-vehicle accident,Moderate,No,No
 CLM01991,Vandalism,Minor,No,No
-CLM01660,Multi-vehicle collision,Moderate,No,No
-CLM01191,Single-vehicle accident,Minor,No,No
-CLM01226,Unclear,Major,No,No
-CLM00603,Parked vehicle damage,Minor,No,No
+CLM01660,Parked vehicle damage,Moderate,No,No
+CLM01191,Unclear,Minor,No,No
+CLM01226,Single-vehicle accident,Major,No,No
+CLM00603,Unclear,Minor,No,No
 CLM00271,Multi-vehicle collision,Moderate,No,No
-CLM01385,Single-vehicle accident,Minor,No,No
+CLM01385,Multi-vehicle collision,Minor,No,No
 CLM00232,Multi-vehicle collision,Major,No,No
 CLM00050,Multi-vehicle collision,Moderate,No,No
 CLM00463,Parked vehicle damage,Minor,No,No
@@ -200,180 +200,180 @@ CLM00856,Single-vehicle accident,Moderate,No,No
 CLM00694,Multi-vehicle collision,Minor,No,No
 CLM01552,Multi-vehicle collision,Major,No,No
 CLM01873,Multi-vehicle collision,Minor,No,No
-CLM00527,Vandalism,Minor,No,No
-CLM00174,Single-vehicle accident,Minor,No,No
-CLM00721,Multi-vehicle collision,Major,Yes,No
-CLM00415,Multi-vehicle collision,Moderate,No,No
+CLM00527,Vandalism,Unclear,No,No
+CLM00174,Unclear,Minor,No,No
+CLM00721,Multi-vehicle collision,Moderate,Yes,No
+CLM00415,Multi-vehicle collision,Minor,No,No
 CLM00238,Multi-vehicle collision,Major,No,No
 CLM01473,Single-vehicle accident,Moderate,No,No
 CLM01336,Multi-vehicle collision,Minor,No,No
 CLM01064,Parked vehicle damage,Minor,No,No
 CLM00024,Single-vehicle accident,Moderate,No,No
 CLM01767,Single-vehicle accident,Minor,No,No
-CLM00064,Single-vehicle accident,Minor,No,No
+CLM00064,Unclear,Minor,No,No
 CLM00290,Vandalism,Minor,Yes,No
 CLM00189,Single-vehicle accident,Moderate,No,No
-CLM00702,Parked vehicle damage,Minor,No,No
-CLM01815,Multi-vehicle collision,Minor,No,No
+CLM00702,Parked vehicle damage,Unclear,No,No
+CLM01815,Vandalism,Minor,No,No
 CLM01138,Single-vehicle accident,Major,No,No
-CLM00355,Single-vehicle accident,Minor,No,No
-CLM00417,Parked vehicle damage,Minor,No,No
+CLM00355,Unclear,Minor,No,No
+CLM00417,Unclear,Minor,No,No
 CLM01246,Single-vehicle accident,Minor,No,No
 CLM00931,Multi-vehicle collision,Moderate,No,No
 CLM00197,Single-vehicle accident,Major,No,No
 CLM00580,Multi-vehicle collision,Major,No,No
 CLM01135,Single-vehicle accident,Moderate,No,No
 CLM01814,Parked vehicle damage,Moderate,No,No
-CLM01935,Multi-vehicle collision,Major,Yes,No
+CLM01935,Parked vehicle damage,Major,Yes,No
 CLM00434,Single-vehicle accident,Major,No,No
 CLM00101,Multi-vehicle collision,Major,Yes,No
 CLM01655,Multi-vehicle collision,Moderate,No,No
 CLM00395,Multi-vehicle collision,Moderate,No,No
-CLM01939,Single-vehicle accident,Major,No,No
-CLM00221,Single-vehicle accident,Moderate,No,No
-CLM01676,Single-vehicle accident,Moderate,No,No
+CLM01939,Single-vehicle accident,Moderate,No,No
+CLM00221,Unclear,Moderate,No,No
+CLM01676,Vandalism,Minor,No,No
 CLM01498,Single-vehicle accident,Moderate,No,No
-CLM01785,Vandalism,Major,No,No
-CLM00345,Single-vehicle accident,Minor,No,No
-CLM01028,Multi-vehicle collision,Minor,No,No
-CLM00889,Multi-vehicle collision,Major,No,No
-CLM01351,Vandalism,Minor,No,No
+CLM01785,Vandalism,Unclear,No,No
+CLM00345,Unclear,Minor,No,No
+CLM01028,Vandalism,Minor,No,No
+CLM00889,Single-vehicle accident,Major,No,No
+CLM01351,Vandalism,Moderate,No,No
 CLM00553,Parked vehicle damage,Minor,No,No
 CLM00744,Parked vehicle damage,Minor,No,No
 CLM01542,Multi-vehicle collision,Minor,No,No
-CLM00539,Single-vehicle accident,Minor,No,No
+CLM00539,Unclear,Minor,No,No
 CLM00907,Multi-vehicle collision,Moderate,No,No
-CLM01395,Parked vehicle damage,Minor,No,No
+CLM01395,Unclear,Minor,No,No
 CLM00116,Multi-vehicle collision,Moderate,No,No
-CLM00830,Parked vehicle damage,Minor,No,No
-CLM01938,Multi-vehicle collision,Major,No,No
-CLM00809,Single-vehicle accident,Major,No,No
+CLM00830,Unclear,Minor,No,No
+CLM01938,Multi-vehicle collision,Moderate,No,No
+CLM00809,Single-vehicle accident,Moderate,No,No
 CLM01311,Single-vehicle accident,Major,No,No
 CLM01005,Vandalism,Minor,No,No
 CLM00306,Multi-vehicle collision,Minor,No,No
-CLM01101,Multi-vehicle collision,Major,No,No
+CLM01101,Multi-vehicle collision,Moderate,No,No
 CLM00480,Multi-vehicle collision,Moderate,No,No
-CLM01424,Single-vehicle accident,Minor,No,No
+CLM01424,Vandalism,Minor,No,No
 CLM01076,Multi-vehicle collision,Major,No,No
 CLM00571,Multi-vehicle collision,Moderate,No,No
 CLM00619,Multi-vehicle collision,Moderate,No,No
 CLM01898,Parked vehicle damage,Moderate,No,No
-CLM01266,Vandalism,Major,No,No
+CLM01266,Vandalism,Unclear,No,No
 CLM00079,Single-vehicle accident,Moderate,No,No
 CLM01912,Multi-vehicle collision,Minor,No,No
 CLM00033,Single-vehicle accident,Moderate,No,No
-CLM01538,Multi-vehicle collision,Major,No,No
-CLM01034,Multi-vehicle collision,Major,No,No
+CLM01538,Multi-vehicle collision,Moderate,No,No
+CLM01034,Multi-vehicle collision,Moderate,No,No
 CLM01563,Single-vehicle accident,Moderate,No,No
-CLM00352,Single-vehicle accident,Minor,No,No
-CLM00164,Multi-vehicle collision,Minor,Yes,No
+CLM00352,Multi-vehicle collision,Minor,No,No
+CLM00164,Multi-vehicle collision,Unclear,Yes,No
 CLM00204,Multi-vehicle collision,Minor,No,No
 CLM01054,Multi-vehicle collision,Minor,No,No
 CLM01365,Parked vehicle damage,Minor,No,No
 CLM01967,Multi-vehicle collision,Minor,No,No
 CLM00496,Multi-vehicle collision,Minor,No,No
 CLM01625,Multi-vehicle collision,Minor,No,No
-CLM01966,Single-vehicle accident,Minor,No,No
-CLM01963,Multi-vehicle collision,Major,No,No
-CLM00611,Multi-vehicle collision,Minor,No,No
+CLM01966,Unclear,Minor,No,No
+CLM01963,Multi-vehicle collision,Moderate,No,No
+CLM00611,Vandalism,Minor,No,No
 CLM00433,Multi-vehicle collision,Minor,No,No
 CLM01492,Multi-vehicle collision,Major,No,No
-CLM00219,Multi-vehicle collision,Minor,No,No
-CLM01931,Multi-vehicle collision,Major,No,No
+CLM00219,Vandalism,Minor,No,No
+CLM01931,Multi-vehicle collision,Moderate,No,No
 CLM01466,Single-vehicle accident,Major,Yes,No
-CLM00631,Multi-vehicle collision,Major,No,Yes
-CLM01382,Vandalism,Minor,No,No
+CLM00631,Multi-vehicle collision,Moderate,No,Yes
+CLM01382,Vandalism,Unclear,No,No
 CLM01302,Multi-vehicle collision,Moderate,No,No
 CLM00060,Multi-vehicle collision,Moderate,No,No
 CLM00299,Vandalism,Minor,No,No
-CLM01711,Single-vehicle accident,Minor,No,No
+CLM01711,Multi-vehicle collision,Minor,No,No
 CLM00074,Multi-vehicle collision,Moderate,No,No
 CLM00163,Multi-vehicle collision,Minor,No,No
-CLM01275,Multi-vehicle collision,Major,No,No
-CLM01594,Multi-vehicle collision,Major,No,No
+CLM01275,Single-vehicle accident,Major,No,No
+CLM01594,Multi-vehicle collision,Moderate,No,No
 CLM01434,Single-vehicle accident,Moderate,No,No
 CLM01613,Parked vehicle damage,Minor,No,No
-CLM00592,Multi-vehicle collision,Moderate,No,No
-CLM00317,Single-vehicle accident,Major,No,No
-CLM00046,Single-vehicle accident,Major,No,No
+CLM00592,Parked vehicle damage,Moderate,No,No
+CLM00317,Multi-vehicle collision,Moderate,No,No
+CLM00046,Single-vehicle accident,Moderate,No,No
 CLM01720,Multi-vehicle collision,Moderate,No,Yes
-CLM01832,Parked vehicle damage,Minor,No,No
+CLM01832,Vandalism,Minor,No,No
 CLM00428,Multi-vehicle collision,Minor,Yes,No
 CLM00582,Multi-vehicle collision,Moderate,No,No
 CLM00077,Multi-vehicle collision,Moderate,No,No
 CLM01917,Parked vehicle damage,Minor,No,No
-CLM01415,Single-vehicle accident,Minor,No,No
+CLM01415,Multi-vehicle collision,Minor,No,No
 CLM00781,Single-vehicle accident,Moderate,No,No
-CLM01920,Single-vehicle accident,Minor,No,No
+CLM01920,Vandalism,Minor,No,No
 CLM01174,Single-vehicle accident,Major,No,No
 CLM01320,Multi-vehicle collision,Major,No,No
 CLM00938,Parked vehicle damage,Moderate,No,No
 CLM00031,Multi-vehicle collision,Minor,No,No
 CLM01092,Multi-vehicle collision,Minor,No,No
 CLM01616,Parked vehicle damage,Minor,No,No
-CLM01230,Multi-vehicle collision,Major,No,No
-CLM00975,Parked vehicle damage,Major,No,No
-CLM01085,Multi-vehicle collision,Major,No,No
-CLM00515,Single-vehicle accident,Minor,No,No
+CLM01230,Multi-vehicle collision,Moderate,No,No
+CLM00975,Multi-vehicle collision,Moderate,No,No
+CLM01085,Multi-vehicle collision,Moderate,No,No
+CLM00515,Unclear,Minor,No,No
 CLM01551,Multi-vehicle collision,Moderate,No,No
 CLM01568,Multi-vehicle collision,Major,No,No
-CLM01811,Single-vehicle accident,Minor,No,No
+CLM01811,Vandalism,Minor,No,No
 CLM01574,Multi-vehicle collision,Moderate,No,No
 CLM00045,Parked vehicle damage,Minor,No,No
 CLM01687,Parked vehicle damage,Moderate,Yes,No
 CLM00169,Multi-vehicle collision,Moderate,No,No
 CLM00304,Parked vehicle damage,Moderate,No,No
-CLM00991,Multi-vehicle collision,Major,No,No
+CLM00991,Multi-vehicle collision,Moderate,No,No
 CLM00556,Multi-vehicle collision,Major,No,No
 CLM01925,Vandalism,Minor,No,No
 CLM00608,Single-vehicle accident,Moderate,No,No
-CLM01619,Single-vehicle accident,Major,No,No
-CLM00758,Vandalism,Major,No,No
+CLM01619,Parked vehicle damage,Moderate,No,No
+CLM00758,Vandalism,Unclear,No,No
 CLM00439,Parked vehicle damage,Minor,No,No
-CLM00583,Multi-vehicle collision,Major,No,Yes
+CLM00583,Multi-vehicle collision,Moderate,No,Yes
 CLM01519,Multi-vehicle collision,Major,No,No
-CLM00528,Multi-vehicle collision,Major,No,No
-CLM00343,Single-vehicle accident,Moderate,No,No
+CLM00528,Single-vehicle accident,Major,No,No
+CLM00343,Multi-vehicle collision,Moderate,No,No
 CLM01737,Vandalism,Minor,No,No
-CLM00368,Single-vehicle accident,Minor,No,No
-CLM00186,Multi-vehicle collision,Minor,No,No
+CLM00368,Vandalism,Moderate,No,No
+CLM00186,Vandalism,Minor,No,No
 CLM01117,Multi-vehicle collision,Moderate,No,No
 CLM01755,Unclear,Unclear,Unclear,Unclear
 CLM01426,Parked vehicle damage,Minor,No,No
-CLM00301,Single-vehicle accident,Minor,No,No
-CLM01904,Vandalism,Major,No,No
-CLM00833,Parked vehicle damage,Minor,No,No
-CLM00544,Single-vehicle accident,Minor,No,No
-CLM01601,Single-vehicle accident,Minor,No,No
+CLM00301,Multi-vehicle collision,Minor,No,No
+CLM01904,Vandalism,Moderate,No,No
+CLM00833,Unclear,Minor,No,No
+CLM00544,Unclear,Minor,No,No
+CLM01601,Unclear,Minor,No,No
 CLM00351,Vandalism,Minor,No,No
 CLM01933,Parked vehicle damage,Minor,No,No
-CLM01511,Single-vehicle accident,Minor,No,No
+CLM01511,Parked vehicle damage,Minor,No,No
 CLM00979,Parked vehicle damage,Minor,No,No
 CLM00176,Parked vehicle damage,Minor,No,No
-CLM00483,Multi-vehicle collision,Major,No,No
+CLM00483,Multi-vehicle collision,Moderate,No,No
 CLM01413,Multi-vehicle collision,Major,No,No
 CLM01611,Parked vehicle damage,Minor,No,No
 CLM00124,Parked vehicle damage,Minor,No,No
-CLM00600,Vandalism,Major,No,No
-CLM01795,Multi-vehicle collision,Minor,No,No
-CLM01746,Vandalism,Minor,No,No
-CLM01379,Multi-vehicle collision,Major,No,No
+CLM00600,Vandalism,Minor,No,No
+CLM01795,Multi-vehicle collision,Moderate,No,No
+CLM01746,Vandalism,Unclear,No,No
+CLM01379,Multi-vehicle collision,Moderate,No,No
 CLM01186,Parked vehicle damage,Minor,No,No
-CLM00486,Vandalism,Major,No,No
+CLM00486,Parked vehicle damage,Moderate,No,No
 CLM00332,Parked vehicle damage,Minor,No,No
-CLM00789,Single-vehicle accident,Minor,No,No
+CLM00789,Unclear,Unclear,No,No
 CLM00195,Multi-vehicle collision,Major,No,No
-CLM00638,Single-vehicle accident,Minor,No,No
-CLM00472,Vandalism,Minor,No,No
-CLM01714,Single-vehicle accident,Minor,No,No
-CLM00323,Multi-vehicle collision,Major,No,No
+CLM00638,Multi-vehicle collision,Minor,No,No
+CLM00472,Vandalism,Unclear,No,No
+CLM01714,Multi-vehicle collision,Minor,No,No
+CLM00323,Multi-vehicle collision,Moderate,No,No
 CLM01197,Single-vehicle accident,Major,No,No
-CLM00267,Single-vehicle accident,Minor,No,No
+CLM00267,Multi-vehicle collision,Minor,No,No
 CLM01544,Parked vehicle damage,Minor,No,No
 CLM01804,Parked vehicle damage,Moderate,No,No
 CLM00068,Multi-vehicle collision,Moderate,No,Yes
-CLM01738,Single-vehicle accident,Minor,No,No
-CLM01593,Single-vehicle accident,Minor,No,No
+CLM01738,Multi-vehicle collision,Minor,No,No
+CLM01593,Multi-vehicle collision,Minor,No,No
 CLM01564,Parked vehicle damage,Minor,No,No
 CLM00481,Multi-vehicle collision,Major,No,No
 CLM01757,Multi-vehicle collision,Moderate,No,No
@@ -381,217 +381,217 @@ CLM01913,Vandalism,Minor,No,No
 CLM01441,Multi-vehicle collision,Moderate,No,No
 CLM01461,Multi-vehicle collision,Moderate,No,No
 CLM00888,Parked vehicle damage,Minor,No,No
-CLM00423,Parked vehicle damage,Minor,No,No
+CLM00423,Vandalism,Minor,No,No
 CLM01675,Parked vehicle damage,Minor,No,No
 CLM01450,Parked vehicle damage,Major,No,No
-CLM00765,Single-vehicle accident,Moderate,No,No
-CLM00520,Single-vehicle accident,Major,No,No
+CLM00765,Multi-vehicle collision,Moderate,No,No
+CLM00520,Unclear,Major,No,No
 CLM01432,Multi-vehicle collision,Major,No,No
-CLM00614,Parked vehicle damage,Minor,No,No
-CLM01531,Parked vehicle damage,Minor,No,No
-CLM01783,Single-vehicle accident,Major,No,No
+CLM00614,Unclear,Minor,No,No
+CLM01531,Vandalism,Minor,No,No
+CLM01783,Unclear,Unclear,No,No
 CLM01659,Multi-vehicle collision,Minor,No,No
 CLM00454,Parked vehicle damage,Minor,No,No
-CLM00731,Single-vehicle accident,Minor,No,No
+CLM00731,Parked vehicle damage,Minor,No,No
 CLM00535,Multi-vehicle collision,Moderate,No,No
 CLM00966,Unclear,Unclear,Unclear,Unclear
-CLM01285,Parked vehicle damage,Major,No,No
-CLM01740,Multi-vehicle collision,Major,No,No
-CLM00262,Vandalism,Major,No,No
+CLM01285,Parked vehicle damage,Moderate,No,No
+CLM01740,Single-vehicle accident,Major,No,No
+CLM00262,Vandalism,Moderate,No,No
 CLM00536,Multi-vehicle collision,Moderate,No,No
 CLM00969,Multi-vehicle collision,Moderate,No,No
 CLM00241,Multi-vehicle collision,Moderate,No,No
 CLM00820,Multi-vehicle collision,Minor,No,No
-CLM00693,Vandalism,Major,No,Yes
+CLM00693,Multi-vehicle collision,Moderate,No,Yes
 CLM00421,Single-vehicle accident,Major,No,No
 CLM01086,Single-vehicle accident,Major,No,No
 CLM01999,Multi-vehicle collision,Moderate,No,No
 CLM00366,Multi-vehicle collision,Minor,No,No
-CLM01023,Single-vehicle accident,Minor,No,No
-CLM01241,Single-vehicle accident,Moderate,No,No
+CLM01023,Multi-vehicle collision,Minor,No,No
+CLM01241,Unclear,Moderate,No,No
 CLM00589,Vandalism,Minor,No,No
 CLM00737,Multi-vehicle collision,Moderate,No,No
-CLM01762,Single-vehicle accident,Minor,No,No
-CLM00942,Vandalism,Minor,No,No
+CLM01762,Unclear,Minor,No,No
+CLM00942,Vandalism,Unclear,No,No
 CLM00072,Parked vehicle damage,Minor,No,No
 CLM01408,Parked vehicle damage,Minor,No,No
 CLM00260,Multi-vehicle collision,Minor,No,No
-CLM00052,Multi-vehicle collision,Moderate,No,No
+CLM00052,Parked vehicle damage,Moderate,No,No
 CLM00199,Multi-vehicle collision,Minor,No,No
 CLM01789,Multi-vehicle collision,Major,No,No
 CLM00651,Single-vehicle accident,Minor,No,No
 CLM00333,Parked vehicle damage,Minor,No,No
 CLM01360,Multi-vehicle collision,Minor,No,No
-CLM00594,Multi-vehicle collision,Major,No,No
+CLM00594,Single-vehicle accident,Major,No,No
 CLM01392,Parked vehicle damage,Minor,No,No
-CLM01801,Single-vehicle accident,Moderate,No,No
+CLM01801,Parked vehicle damage,Moderate,No,No
 CLM01315,Multi-vehicle collision,Major,No,No
-CLM01112,Vandalism,Major,No,No
-CLM01007,Single-vehicle accident,Minor,No,No
+CLM01112,Vandalism,Unclear,No,No
+CLM01007,Unclear,Minor,No,No
 CLM01327,Multi-vehicle collision,Minor,No,No
-CLM00427,Multi-vehicle collision,Major,No,No
+CLM00427,Single-vehicle accident,Major,No,No
 CLM01559,Multi-vehicle collision,Moderate,No,No
-CLM01294,Single-vehicle accident,Moderate,No,No
-CLM00591,Vandalism,Major,No,No
+CLM01294,Unclear,Moderate,No,No
+CLM00591,Vandalism,Moderate,No,No
 CLM01958,Multi-vehicle collision,Moderate,No,No
-CLM01977,Single-vehicle accident,Minor,No,No
-CLM01133,Single-vehicle accident,Minor,No,No
+CLM01977,Multi-vehicle collision,Minor,No,No
+CLM01133,Parked vehicle damage,Minor,No,No
 CLM00986,Multi-vehicle collision,Moderate,No,No
 CLM00399,Multi-vehicle collision,Major,No,No
 CLM01512,Multi-vehicle collision,Major,No,Yes
 CLM00437,Multi-vehicle collision,Minor,No,No
-CLM00193,Single-vehicle accident,Major,No,No
+CLM00193,Single-vehicle accident,Moderate,No,No
 CLM01436,Multi-vehicle collision,Moderate,No,No
 CLM00615,Parked vehicle damage,Minor,No,No
-CLM01494,Single-vehicle accident,Minor,No,No
+CLM01494,Vandalism,Minor,No,No
 CLM00577,Parked vehicle damage,Minor,No,No
 CLM00987,Multi-vehicle collision,Minor,No,No
 CLM01433,Multi-vehicle collision,Moderate,No,No
 CLM00707,Parked vehicle damage,Minor,No,No
-CLM01259,Single-vehicle accident,Minor,No,No
+CLM01259,Vandalism,Minor,No,No
 CLM00142,Parked vehicle damage,Minor,No,No
-CLM01358,Single-vehicle accident,Minor,No,No
+CLM01358,Unclear,Minor,No,No
 CLM00003,Parked vehicle damage,Minor,No,No
 CLM01222,Vandalism,Minor,No,No
-CLM01870,Parked vehicle damage,Major,No,No
-CLM01623,Vandalism,Minor,No,No
+CLM01870,Parked vehicle damage,Moderate,No,No
+CLM01623,Vandalism,Unclear,No,No
 CLM00340,Single-vehicle accident,Major,No,No
 CLM01770,Vandalism,Minor,No,No
-CLM01537,Multi-vehicle collision,Major,No,No
+CLM01537,Single-vehicle accident,Major,No,No
 CLM00484,Single-vehicle accident,Moderate,No,No
 CLM00266,Multi-vehicle collision,Moderate,No,No
-CLM00377,Vandalism,Major,No,No
+CLM00377,Vandalism,Unclear,No,No
 CLM00742,Single-vehicle accident,Minor,No,No
-CLM01014,Single-vehicle accident,Major,No,No
+CLM01014,Single-vehicle accident,Moderate,No,No
 CLM00440,Parked vehicle damage,Minor,No,No
-CLM00272,Vandalism,Minor,No,No
+CLM00272,Vandalism,Moderate,No,No
 CLM00185,Multi-vehicle collision,Moderate,No,No
-CLM00940,Single-vehicle accident,Major,No,No
-CLM00245,Vandalism,Major,No,No
+CLM00940,Single-vehicle accident,Moderate,No,No
+CLM00245,Vandalism,Moderate,No,No
 CLM00932,Multi-vehicle collision,Moderate,No,No
-CLM00446,Single-vehicle accident,Minor,No,No
+CLM00446,Vandalism,Minor,No,No
 CLM00597,Multi-vehicle collision,Minor,No,No
 CLM00818,Multi-vehicle collision,Minor,No,No
 CLM01273,Multi-vehicle collision,Minor,No,No
 CLM01677,Parked vehicle damage,Minor,No,No
-CLM00487,Single-vehicle accident,Minor,No,No
+CLM00487,Unclear,Minor,No,No
 CLM00681,Single-vehicle accident,Minor,No,No
-CLM00416,Vandalism,Minor,No,No
+CLM00416,Vandalism,Unclear,No,No
 CLM00274,Multi-vehicle collision,Minor,No,No
-CLM01472,Multi-vehicle collision,Moderate,No,No
-CLM01830,Single-vehicle accident,Minor,No,No
+CLM01472,Parked vehicle damage,Moderate,No,No
+CLM01830,Unclear,Minor,No,No
 CLM01455,Multi-vehicle collision,Moderate,No,No
 CLM00251,Multi-vehicle collision,Moderate,No,No
-CLM00414,Multi-vehicle collision,Moderate,No,No
+CLM00414,Parked vehicle damage,Moderate,No,No
 CLM01386,Multi-vehicle collision,Minor,No,No
-CLM01308,Single-vehicle accident,Minor,No,No
+CLM01308,Unclear,Minor,No,No
 CLM00716,Vandalism,Minor,No,No
-CLM00311,Parked vehicle damage,Minor,No,No
+CLM00311,Unclear,Minor,No,No
 CLM00927,Multi-vehicle collision,Major,No,No
-CLM00382,Parked vehicle damage,Major,No,No
-CLM01566,Vandalism,Major,No,No
+CLM00382,Parked vehicle damage,Moderate,No,No
+CLM01566,Vandalism,Moderate,No,No
 CLM00426,Multi-vehicle collision,Minor,No,No
 CLM01875,Multi-vehicle collision,Minor,No,No
-CLM00533,Single-vehicle accident,Minor,No,No
-CLM00753,Multi-vehicle collision,Major,No,No
+CLM00533,Multi-vehicle collision,Minor,No,No
+CLM00753,Multi-vehicle collision,Moderate,No,No
 CLM00766,Multi-vehicle collision,Major,No,No
 CLM01357,Multi-vehicle collision,Moderate,No,No
 CLM00409,Multi-vehicle collision,Moderate,No,No
-CLM01615,Single-vehicle accident,Minor,No,No
+CLM01615,Unclear,Minor,No,No
 CLM00695,Multi-vehicle collision,Major,No,No
 CLM01739,Multi-vehicle collision,Major,No,No
 CLM00549,Multi-vehicle collision,Moderate,No,No
-CLM00937,Single-vehicle accident,Minor,No,No
-CLM01390,Single-vehicle accident,Minor,No,No
+CLM00937,Vandalism,Minor,No,No
+CLM01390,Vandalism,Minor,No,No
 CLM01608,Multi-vehicle collision,Major,Yes,No
 CLM01940,Multi-vehicle collision,Moderate,No,No
 CLM01482,Vandalism,Minor,No,No
-CLM00183,Multi-vehicle collision,Major,No,No
+CLM00183,Unclear,Major,No,No
 CLM01941,Multi-vehicle collision,Major,No,No
-CLM01161,Single-vehicle accident,Major,No,No
-CLM00171,Single-vehicle accident,Minor,No,No
+CLM01161,Single-vehicle accident,Moderate,No,No
+CLM00171,Multi-vehicle collision,Minor,No,No
 CLM00293,Multi-vehicle collision,Moderate,No,No
-CLM00562,Single-vehicle accident,Major,No,No
-CLM01457,Single-vehicle accident,Minor,No,No
+CLM00562,Unclear,Moderate,No,No
+CLM01457,Vandalism,Minor,No,No
 CLM01877,Parked vehicle damage,Minor,No,No
 CLM01652,Single-vehicle accident,Moderate,No,No
 CLM00850,Multi-vehicle collision,Major,No,No
 CLM00273,Multi-vehicle collision,Moderate,No,No
 CLM01550,Single-vehicle accident,Minor,No,No
-CLM01035,Single-vehicle accident,Minor,No,No
+CLM01035,Unclear,Minor,No,No
 CLM01744,Multi-vehicle collision,Moderate,No,No
 CLM00372,Parked vehicle damage,Minor,No,No
-CLM01670,Single-vehicle accident,Minor,No,No
+CLM01670,Single-vehicle accident,Moderate,No,No
 CLM00722,Single-vehicle accident,Moderate,No,No
-CLM00734,Single-vehicle accident,Moderate,No,No
-CLM00778,Vandalism,Minor,No,Yes
+CLM00734,Single-vehicle accident,Minor,No,No
+CLM00778,Vandalism,Unclear,No,Yes
 CLM00519,Vandalism,Minor,No,No
-CLM00335,Multi-vehicle collision,Minor,No,No
+CLM00335,Parked vehicle damage,Moderate,No,No
 CLM00846,Multi-vehicle collision,Minor,No,No
 CLM01252,Multi-vehicle collision,Moderate,No,No
-CLM01053,Single-vehicle accident,Major,No,No
-CLM01924,Single-vehicle accident,Minor,No,No
+CLM01053,Single-vehicle accident,Moderate,No,No
+CLM01924,Multi-vehicle collision,Minor,No,No
 CLM00016,Multi-vehicle collision,Major,No,No
 CLM00708,Multi-vehicle collision,Minor,No,No
-CLM00901,Single-vehicle accident,Minor,No,No
+CLM00901,Parked vehicle damage,Minor,No,No
 CLM01980,Unclear,Unclear,Unclear,Unclear
-CLM01573,Single-vehicle accident,Moderate,No,No
-CLM00904,Multi-vehicle collision,Major,No,No
-CLM00466,Single-vehicle accident,Minor,No,No
+CLM01573,Parked vehicle damage,Moderate,No,No
+CLM00904,Multi-vehicle collision,Moderate,No,No
+CLM00466,Vandalism,Minor,No,No
 CLM01978,Multi-vehicle collision,Moderate,No,No
 CLM00200,Multi-vehicle collision,Moderate,No,No
-CLM01207,Single-vehicle accident,Minor,No,No
+CLM01207,Vandalism,Minor,No,No
 CLM01056,Parked vehicle damage,Minor,No,No
-CLM01132,Multi-vehicle collision,Minor,No,No
+CLM01132,Multi-vehicle collision,Unclear,No,No
 CLM01380,Parked vehicle damage,Minor,No,No
-CLM00999,Single-vehicle accident,Minor,No,No
-CLM00728,Single-vehicle accident,Minor,No,No
-CLM01772,Single-vehicle accident,Major,No,No
+CLM00999,Unclear,Minor,No,No
+CLM00728,Single-vehicle accident,Moderate,No,No
+CLM01772,Single-vehicle accident,Moderate,No,No
 CLM01910,Vandalism,Minor,No,No
 CLM01822,Multi-vehicle collision,Major,No,No
 CLM00568,Multi-vehicle collision,Moderate,No,No
-CLM00044,Single-vehicle accident,Minor,No,No
+CLM00044,Vandalism,Minor,No,No
 CLM00275,Parked vehicle damage,Minor,No,No
 CLM01097,Single-vehicle accident,Moderate,No,No
-CLM00102,Single-vehicle accident,Moderate,No,No
-CLM01232,Single-vehicle accident,Minor,No,No
+CLM00102,Unclear,Moderate,No,No
+CLM01232,Unclear,Minor,No,No
 CLM01722,Multi-vehicle collision,Major,No,No
 CLM01833,Single-vehicle accident,Major,No,No
 CLM00108,Parked vehicle damage,Minor,No,No
 CLM01618,Vandalism,Major,No,No
 CLM00498,Single-vehicle accident,Moderate,No,No
 CLM01981,Single-vehicle accident,Moderate,Yes,No
-CLM00882,Vandalism,Major,No,No
+CLM00882,Vandalism,Moderate,No,No
 CLM00757,Multi-vehicle collision,Minor,No,No
-CLM00620,Vandalism,Minor,No,No
+CLM00620,Vandalism,Unclear,No,No
 CLM01107,Vandalism,Minor,No,No
 CLM01936,Single-vehicle accident,Minor,No,No
-CLM00810,Vandalism,Minor,No,No
+CLM00810,Vandalism,Unclear,No,No
 CLM01038,Vandalism,Major,No,No
-CLM00073,Multi-vehicle collision,Major,No,No
-CLM01284,Single-vehicle accident,Minor,No,No
-CLM01272,Multi-vehicle collision,Moderate,No,No
-CLM01335,Single-vehicle accident,Major,No,No
+CLM00073,Multi-vehicle collision,Moderate,No,No
+CLM01284,Vandalism,Minor,No,No
+CLM01272,Single-vehicle accident,Moderate,No,No
+CLM01335,Single-vehicle accident,Moderate,No,No
 CLM01459,Single-vehicle accident,Moderate,No,No
 CLM00482,Single-vehicle accident,Moderate,No,No
 CLM01069,Multi-vehicle collision,Major,No,No
 CLM00507,Parked vehicle damage,Minor,No,No
 CLM01238,Multi-vehicle collision,Moderate,No,No
-CLM01862,Single-vehicle accident,Moderate,No,No
+CLM01862,Multi-vehicle collision,Moderate,No,No
 CLM01990,Multi-vehicle collision,Minor,No,No
 CLM01477,Vandalism,Minor,No,No
-CLM01867,Single-vehicle accident,Minor,No,No
+CLM01867,Single-vehicle accident,Moderate,No,No
 CLM01456,Multi-vehicle collision,Major,No,No
 CLM00312,Single-vehicle accident,Minor,No,No
 CLM00963,Multi-vehicle collision,Minor,No,No
 CLM00406,Parked vehicle damage,Minor,No,No
-CLM01331,Single-vehicle accident,Minor,No,No
+CLM01331,Multi-vehicle collision,Minor,No,No
 CLM01650,Multi-vehicle collision,Moderate,No,No
-CLM00310,Vandalism,Major,No,No
-CLM00227,Vandalism,Minor,No,No
-CLM01858,Single-vehicle accident,Minor,No,No
+CLM00310,Vandalism,Moderate,No,No
+CLM00227,Vandalism,Unclear,No,No
+CLM01858,Unclear,Minor,No,No
 CLM00711,Parked vehicle damage,Minor,No,No
-CLM01944,Multi-vehicle collision,Major,No,No
+CLM01944,Single-vehicle accident,Moderate,No,No
 CLM01384,Parked vehicle damage,Minor,No,No
 CLM01786,Parked vehicle damage,Minor,No,No
 CLM00149,Single-vehicle accident,Minor,No,No
@@ -601,14 +601,14 @@ CLM00926,Unclear,Unclear,Unclear,Unclear
 CLM00943,Multi-vehicle collision,Major,No,No
 CLM00837,Multi-vehicle collision,Minor,No,No
 CLM00576,Multi-vehicle collision,Minor,No,No
-CLM00558,Vandalism,Minor,No,No
-CLM01236,Multi-vehicle collision,Major,No,No
-CLM01361,Single-vehicle accident,Major,No,No
+CLM00558,Vandalism,Unclear,No,No
+CLM01236,Single-vehicle accident,Major,No,No
+CLM01361,Single-vehicle accident,Moderate,No,No
 CLM01348,Multi-vehicle collision,Moderate,Yes,No
 CLM01162,Multi-vehicle collision,Moderate,No,No
 CLM01443,Multi-vehicle collision,Minor,No,No
 CLM00287,Multi-vehicle collision,Major,No,No
-CLM01605,Vandalism,Major,No,No
+CLM01605,Vandalism,Minor,No,No
 CLM01058,Parked vehicle damage,Minor,No,No
 CLM00599,Multi-vehicle collision,Minor,Yes,No
 CLM00933,Multi-vehicle collision,Minor,No,No
@@ -616,46 +616,46 @@ CLM01462,Parked vehicle damage,Minor,No,No
 CLM01638,Parked vehicle damage,Moderate,No,No
 CLM01588,Multi-vehicle collision,Minor,No,No
 CLM01041,Multi-vehicle collision,Moderate,No,No
-CLM01231,Single-vehicle accident,Minor,No,No
-CLM00807,Multi-vehicle collision,Major,No,No
+CLM01231,Multi-vehicle collision,Minor,No,No
+CLM00807,Multi-vehicle collision,Moderate,No,No
 CLM00905,Multi-vehicle collision,Moderate,No,No
 CLM01680,Single-vehicle accident,Major,No,No
 CLM01205,Parked vehicle damage,Minor,No,No
-CLM00768,Multi-vehicle collision,Major,No,No
-CLM00610,Vandalism,Minor,No,No
-CLM01993,Single-vehicle accident,Moderate,No,No
-CLM01565,Vandalism,Minor,No,No
+CLM00768,Multi-vehicle collision,Moderate,No,No
+CLM00610,Vandalism,Moderate,No,No
+CLM01993,Single-vehicle accident,Minor,No,No
+CLM01565,Vandalism,Unclear,No,No
 CLM01423,Multi-vehicle collision,Moderate,No,No
 CLM01011,Multi-vehicle collision,Moderate,No,No
 CLM00494,Multi-vehicle collision,Minor,No,No
 CLM01321,Vandalism,Minor,No,No
-CLM00278,Single-vehicle accident,Minor,No,Yes
+CLM00278,Vandalism,Minor,No,Yes
 CLM01847,Multi-vehicle collision,Minor,No,No
-CLM00359,Single-vehicle accident,Moderate,No,No
-CLM01111,Multi-vehicle collision,Minor,No,No
-CLM00237,Multi-vehicle collision,Major,No,No
-CLM00552,Multi-vehicle collision,Major,No,No
-CLM01868,Vandalism,Minor,No,No
-CLM01813,Single-vehicle accident,Minor,No,Yes
-CLM00209,Multi-vehicle collision,Major,No,No
-CLM01387,Single-vehicle accident,Major,No,No
+CLM00359,Unclear,Moderate,No,No
+CLM01111,Vandalism,Minor,No,No
+CLM00237,Multi-vehicle collision,Moderate,No,No
+CLM00552,Multi-vehicle collision,Moderate,No,No
+CLM01868,Vandalism,Unclear,No,No
+CLM01813,Multi-vehicle collision,Minor,No,Yes
+CLM00209,Multi-vehicle collision,Moderate,No,No
+CLM01387,Single-vehicle accident,Moderate,No,No
 CLM01561,Multi-vehicle collision,Moderate,No,No
 CLM00059,Multi-vehicle collision,Moderate,No,No
-CLM00632,Vandalism,Major,No,No
+CLM00632,Vandalism,Moderate,No,No
 CLM01962,Vandalism,Minor,No,No
 CLM01860,Multi-vehicle collision,Moderate,No,No
-CLM01817,Single-vehicle accident,Minor,No,No
+CLM01817,Multi-vehicle collision,Minor,No,No
 CLM00364,Multi-vehicle collision,Moderate,No,No
 CLM00506,Parked vehicle damage,Minor,No,No
-CLM01166,Single-vehicle accident,Minor,No,No
+CLM01166,Vandalism,Minor,No,No
 CLM01122,Single-vehicle accident,Moderate,Yes,No
-CLM01630,Single-vehicle accident,Major,No,No
-CLM01217,Vandalism,Major,No,No
+CLM01630,Single-vehicle accident,Moderate,No,No
+CLM01217,Vandalism,Unclear,No,No
 CLM01152,Parked vehicle damage,Minor,No,No
 CLM01125,Multi-vehicle collision,Minor,No,No
 CLM01595,Multi-vehicle collision,Moderate,No,No
 CLM00119,Multi-vehicle collision,Minor,No,No
-CLM01250,Multi-vehicle collision,Major,No,No
+CLM01250,Single-vehicle accident,Major,No,No
 CLM01994,Multi-vehicle collision,Major,No,No
 CLM00523,Multi-vehicle collision,Minor,No,No
 CLM00514,Single-vehicle accident,Minor,No,No
@@ -665,37 +665,37 @@ CLM01019,Single-vehicle accident,Minor,No,No
 CLM00381,Multi-vehicle collision,Moderate,No,No
 CLM01030,Single-vehicle accident,Minor,No,No
 CLM01689,Single-vehicle accident,Moderate,No,No
-CLM00085,Parked vehicle damage,Minor,No,No
+CLM00085,Unclear,Minor,No,No
 CLM01678,Multi-vehicle collision,Minor,No,No
-CLM00330,Single-vehicle accident,Minor,No,No
-CLM00007,Vandalism,Minor,No,No
-CLM00746,Multi-vehicle collision,Major,No,No
+CLM00330,Unclear,Minor,No,No
+CLM00007,Vandalism,Unclear,No,No
+CLM00746,Single-vehicle accident,Major,No,No
 CLM01554,Single-vehicle accident,Major,No,No
 CLM00915,Multi-vehicle collision,Moderate,No,No
 CLM00874,Multi-vehicle collision,Moderate,No,No
 CLM00452,Vandalism,Minor,No,No
 CLM00491,Multi-vehicle collision,Major,No,No
-CLM01481,Single-vehicle accident,Major,No,No
-CLM00288,Multi-vehicle collision,Minor,No,No
+CLM01481,Unclear,Moderate,No,No
+CLM00288,Parked vehicle damage,Minor,No,No
 CLM00949,Multi-vehicle collision,Minor,No,No
-CLM01986,Multi-vehicle collision,Major,No,No
+CLM01986,Multi-vehicle collision,Moderate,No,No
 CLM01369,Multi-vehicle collision,Moderate,No,No
 CLM01147,Multi-vehicle collision,Minor,No,No
 CLM00706,Single-vehicle accident,Major,No,No
-CLM01727,Single-vehicle accident,Minor,No,No
+CLM01727,Parked vehicle damage,Minor,No,No
 CLM01702,Single-vehicle accident,Minor,No,No
-CLM01629,Single-vehicle accident,Minor,No,No
-CLM01600,Single-vehicle accident,Minor,No,No
+CLM01629,Unclear,Minor,No,No
+CLM01600,Unclear,Minor,No,No
 CLM01539,Parked vehicle damage,Minor,No,No
-CLM01406,Vandalism,Major,No,No
+CLM01406,Vandalism,Moderate,No,No
 CLM01651,Multi-vehicle collision,Moderate,No,No
-CLM00328,Multi-vehicle collision,Major,No,No
+CLM00328,Multi-vehicle collision,Moderate,No,No
 CLM00443,Multi-vehicle collision,Major,No,No
 CLM00775,Multi-vehicle collision,Major,No,No
-CLM01088,Multi-vehicle collision,Major,No,Yes
+CLM01088,Multi-vehicle collision,Moderate,No,Yes
 CLM01221,Multi-vehicle collision,Major,No,No
 CLM01636,Multi-vehicle collision,Moderate,No,No
-CLM00178,Single-vehicle accident,Minor,No,No
+CLM00178,Unclear,Minor,No,No
 CLM01323,Single-vehicle accident,Minor,No,No
 CLM00705,Multi-vehicle collision,Moderate,No,No
 CLM00087,Multi-vehicle collision,Moderate,No,No
@@ -706,28 +706,28 @@ CLM01829,Multi-vehicle collision,Major,No,No
 CLM00055,Multi-vehicle collision,Minor,No,No
 CLM01502,Multi-vehicle collision,Moderate,No,No
 CLM00644,Parked vehicle damage,Minor,No,No
-CLM00678,Single-vehicle accident,Minor,No,No
+CLM00678,Vandalism,Minor,No,No
 CLM00222,Single-vehicle accident,Moderate,No,No
-CLM00114,Parked vehicle damage,Major,No,No
+CLM00114,Parked vehicle damage,Moderate,No,No
 CLM00983,Multi-vehicle collision,Minor,No,No
 CLM01229,Multi-vehicle collision,Moderate,No,No
-CLM01000,Single-vehicle accident,Minor,No,No
-CLM00175,Single-vehicle accident,Major,No,No
-CLM00782,Multi-vehicle collision,Major,No,No
-CLM00590,Vandalism,Major,No,No
+CLM01000,Unclear,Minor,No,No
+CLM00175,Single-vehicle accident,Moderate,No,No
+CLM00782,Parked vehicle damage,Major,No,No
+CLM00590,Vandalism,Unclear,No,No
 CLM01560,Single-vehicle accident,Moderate,No,No
-CLM00019,Parked vehicle damage,Minor,No,No
+CLM00019,Vandalism,Minor,No,No
 CLM00424,Multi-vehicle collision,Minor,No,No
-CLM01344,Single-vehicle accident,Minor,No,No
+CLM01344,Unclear,Minor,No,No
 CLM00286,Single-vehicle accident,Major,No,No
 CLM01584,Multi-vehicle collision,Minor,No,No
-CLM00429,Vandalism,Major,No,No
-CLM01510,Single-vehicle accident,Major,No,No
-CLM01319,Vandalism,Major,No,No
+CLM00429,Vandalism,Moderate,No,No
+CLM01510,Single-vehicle accident,Moderate,No,No
+CLM01319,Vandalism,Minor,No,No
 CLM00670,Parked vehicle damage,Minor,No,No
 CLM00032,Multi-vehicle collision,Moderate,No,No
-CLM00941,Multi-vehicle collision,Minor,No,No
-CLM00723,Single-vehicle accident,Minor,No,No
+CLM00941,Parked vehicle damage,Minor,No,No
+CLM00723,Single-vehicle accident,Moderate,No,No
 CLM00995,Vandalism,Minor,No,No
 CLM00215,Multi-vehicle collision,Moderate,No,No
 CLM00814,Vandalism,Minor,No,No
@@ -736,168 +736,168 @@ CLM00561,Parked vehicle damage,Minor,Yes,No
 CLM01113,Parked vehicle damage,Minor,No,No
 CLM00701,Vandalism,Minor,No,No
 CLM01579,Multi-vehicle collision,Moderate,No,No
-CLM01190,Vandalism,Minor,No,No
-CLM00342,Single-vehicle accident,Major,No,No
+CLM01190,Vandalism,Unclear,No,No
+CLM00342,Single-vehicle accident,Moderate,No,No
 CLM00630,Single-vehicle accident,Minor,No,Yes
-CLM00148,Single-vehicle accident,Minor,No,No
-CLM01310,Single-vehicle accident,Minor,No,No
-CLM00361,Single-vehicle accident,Moderate,No,No
+CLM00148,Vandalism,Minor,No,No
+CLM01310,Unclear,Minor,No,No
+CLM00361,Unclear,Moderate,No,No
 CLM00084,Multi-vehicle collision,Major,No,No
-CLM00049,Vandalism,Major,No,No
+CLM00049,Vandalism,Unclear,No,No
 CLM00469,Single-vehicle accident,Major,No,No
 CLM00156,Single-vehicle accident,Minor,No,No
 CLM00773,Multi-vehicle collision,Major,No,No
 CLM01240,Parked vehicle damage,Minor,No,No
 CLM01201,Vandalism,Minor,No,No
-CLM01403,Single-vehicle accident,Moderate,No,No
-CLM01203,Single-vehicle accident,Moderate,No,No
-CLM01631,Multi-vehicle collision,Major,No,No
+CLM01403,Multi-vehicle collision,Moderate,No,No
+CLM01203,Single-vehicle accident,Major,No,No
+CLM01631,Single-vehicle accident,Moderate,No,No
 CLM00501,Multi-vehicle collision,Minor,No,No
 CLM01765,Multi-vehicle collision,Moderate,No,No
 CLM00180,Multi-vehicle collision,Minor,No,No
-CLM01048,Single-vehicle accident,Major,No,No
+CLM01048,Single-vehicle accident,Moderate,No,No
 CLM01756,Multi-vehicle collision,Moderate,Yes,No
 CLM00951,Single-vehicle accident,Moderate,No,No
-CLM01317,Single-vehicle accident,Minor,No,No
+CLM01317,Unclear,Minor,No,No
 CLM01620,Parked vehicle damage,Minor,No,No
-CLM00529,Multi-vehicle collision,Major,No,No
+CLM00529,Multi-vehicle collision,Moderate,No,No
 CLM00347,Single-vehicle accident,Moderate,No,No
 CLM01388,Parked vehicle damage,Minor,No,No
-CLM01961,Single-vehicle accident,Minor,No,No
+CLM01961,Multi-vehicle collision,Minor,No,No
 CLM01051,Multi-vehicle collision,Minor,No,No
 CLM01973,Single-vehicle accident,Minor,No,No
 CLM01442,Single-vehicle accident,Minor,No,No
-CLM00602,Multi-vehicle collision,Major,No,No
+CLM00602,Multi-vehicle collision,Moderate,No,No
 CLM01282,Parked vehicle damage,Minor,No,No
 CLM00244,Parked vehicle damage,Minor,No,No
-CLM01337,Multi-vehicle collision,Major,No,No
-CLM01068,Multi-vehicle collision,Minor,No,No
+CLM01337,Multi-vehicle collision,Moderate,No,No
+CLM01068,Unclear,Minor,No,No
 CLM01476,Vandalism,Minor,No,No
 CLM00313,Vandalism,Minor,Yes,No
-CLM00436,Single-vehicle accident,Minor,No,No
+CLM00436,Unclear,Minor,No,No
 CLM01899,Single-vehicle accident,Major,No,No
-CLM01329,Multi-vehicle collision,Major,No,No
-CLM00309,Single-vehicle accident,Major,No,No
-CLM00431,Single-vehicle accident,Major,No,No
+CLM01329,Multi-vehicle collision,Moderate,No,No
+CLM00309,Single-vehicle accident,Moderate,No,No
+CLM00431,Single-vehicle accident,Moderate,No,No
 CLM00661,Vandalism,Minor,No,No
 CLM00371,Vandalism,Minor,No,No
 CLM00567,Parked vehicle damage,Minor,No,No
-CLM00980,Multi-vehicle collision,Major,No,No
+CLM00980,Unclear,Moderate,No,No
 CLM00182,Parked vehicle damage,Minor,No,No
 CLM01363,Multi-vehicle collision,Moderate,No,No
-CLM00622,Multi-vehicle collision,Minor,No,No
+CLM00622,Unclear,Minor,No,No
 CLM00819,Multi-vehicle collision,Major,No,No
-CLM01193,Multi-vehicle collision,Moderate,No,No
-CLM00953,Single-vehicle accident,Minor,No,No
+CLM01193,Parked vehicle damage,Moderate,No,No
+CLM00953,Unclear,Minor,No,No
 CLM01422,Multi-vehicle collision,Minor,No,No
 CLM01841,Parked vehicle damage,Minor,No,No
 CLM00923,Parked vehicle damage,Minor,No,No
 CLM01074,Multi-vehicle collision,Moderate,No,No
 CLM00297,Multi-vehicle collision,Moderate,No,No
 CLM00967,Multi-vehicle collision,Moderate,No,No
-CLM00462,Multi-vehicle collision,Major,No,No
+CLM00462,Multi-vehicle collision,Moderate,No,No
 CLM01303,Multi-vehicle collision,Moderate,No,No
-CLM01177,Single-vehicle accident,Minor,No,No
-CLM00378,Vandalism,Major,Yes,No
-CLM00799,Multi-vehicle collision,Major,No,Yes
+CLM01177,Unclear,Minor,No,No
+CLM00378,Vandalism,Moderate,Yes,No
+CLM00799,Multi-vehicle collision,Moderate,No,Yes
 CLM01103,Parked vehicle damage,Minor,No,No
 CLM00106,Multi-vehicle collision,Moderate,No,No
 CLM00127,Multi-vehicle collision,Moderate,No,No
 CLM01996,Single-vehicle accident,Moderate,No,No
 CLM00839,Multi-vehicle collision,Major,No,No
-CLM00356,Vandalism,Major,No,No
-CLM01617,Single-vehicle accident,Minor,No,No
+CLM00356,Vandalism,Moderate,No,No
+CLM01617,Unclear,Minor,No,No
 CLM00683,Multi-vehicle collision,Moderate,No,No
 CLM00813,Single-vehicle accident,Moderate,No,No
 CLM01681,Multi-vehicle collision,Moderate,No,No
 CLM00210,Vandalism,Major,No,No
-CLM01493,Single-vehicle accident,Minor,No,No
-CLM00141,Single-vehicle accident,Minor,No,No
-CLM01975,Single-vehicle accident,Major,No,No
+CLM01493,Vandalism,Minor,No,No
+CLM00141,Unclear,Minor,No,No
+CLM01975,Vandalism,Minor,No,No
 CLM01340,Multi-vehicle collision,Moderate,No,No
 CLM01798,Multi-vehicle collision,Major,No,No
-CLM01575,Single-vehicle accident,Minor,No,No
-CLM01182,Vandalism,Minor,No,No
-CLM01394,Multi-vehicle collision,Major,No,No
+CLM01575,Vandalism,Minor,No,No
+CLM01182,Vandalism,Unclear,No,No
+CLM01394,Single-vehicle accident,Moderate,No,No
 CLM01816,Parked vehicle damage,Minor,No,No
 CLM00712,Multi-vehicle collision,Moderate,Yes,No
 CLM01794,Multi-vehicle collision,Major,No,No
 CLM00893,Multi-vehicle collision,Major,No,No
-CLM00860,Vandalism,Major,No,No
-CLM00011,Multi-vehicle collision,Major,No,No
-CLM01695,Single-vehicle accident,Minor,No,No
-CLM01428,Single-vehicle accident,Minor,No,No
+CLM00860,Vandalism,Moderate,No,No
+CLM00011,Multi-vehicle collision,Moderate,No,No
+CLM01695,Multi-vehicle collision,Minor,No,No
+CLM01428,Unclear,Minor,No,No
 CLM00283,Parked vehicle damage,Minor,No,No
 CLM00811,Multi-vehicle collision,Moderate,No,No
 CLM01342,Parked vehicle damage,Minor,No,No
-CLM00292,Parked vehicle damage,Minor,No,No
-CLM00755,Multi-vehicle collision,Major,No,No
+CLM00292,Unclear,Minor,No,No
+CLM00755,Multi-vehicle collision,Moderate,No,No
 CLM00627,Parked vehicle damage,Minor,No,No
-CLM00944,Multi-vehicle collision,Major,No,No
+CLM00944,Multi-vehicle collision,Moderate,No,No
 CLM00862,Multi-vehicle collision,Moderate,No,No
 CLM00130,Parked vehicle damage,Minor,No,No
 CLM01176,Parked vehicle damage,Minor,No,No
-CLM00324,Single-vehicle accident,Minor,No,No
-CLM01091,Multi-vehicle collision,Major,No,No
-CLM00844,Multi-vehicle collision,Major,No,No
-CLM00964,Parked vehicle damage,Moderate,No,No
-CLM01865,Multi-vehicle collision,Major,No,No
-CLM00866,Single-vehicle accident,Minor,No,No
+CLM00324,Multi-vehicle collision,Minor,No,No
+CLM01091,Multi-vehicle collision,Moderate,No,No
+CLM00844,Multi-vehicle collision,Moderate,No,No
+CLM00964,Parked vehicle damage,Minor,No,No
+CLM01865,Multi-vehicle collision,Moderate,No,No
+CLM00866,Single-vehicle accident,Moderate,No,No
 CLM00922,Parked vehicle damage,Minor,No,No
-CLM00696,Multi-vehicle collision,Moderate,No,No
+CLM00696,Multi-vehicle collision,Minor,No,No
 CLM00216,Vandalism,Minor,No,No
-CLM01781,Single-vehicle accident,Minor,No,No
+CLM01781,Vandalism,Minor,No,No
 CLM01262,Multi-vehicle collision,Minor,No,Yes
 CLM00159,Parked vehicle damage,Minor,No,No
 CLM01059,Single-vehicle accident,Major,No,No
 CLM00989,Parked vehicle damage,Minor,No,No
-CLM00842,Single-vehicle accident,Minor,No,No
+CLM00842,Unclear,Minor,No,No
 CLM00635,Multi-vehicle collision,Moderate,No,No
-CLM00517,Vandalism,Major,No,No
+CLM00517,Vandalism,Unclear,No,No
 CLM01429,Single-vehicle accident,Minor,No,No
 CLM01748,Multi-vehicle collision,Moderate,No,No
 CLM00598,Multi-vehicle collision,Minor,No,No
 CLM00196,Multi-vehicle collision,Minor,No,No
-CLM01784,Multi-vehicle collision,Moderate,No,No
+CLM01784,Multi-vehicle collision,Minor,No,No
 CLM00870,Multi-vehicle collision,Moderate,No,No
 CLM00411,Single-vehicle accident,Major,No,No
-CLM00097,Single-vehicle accident,Minor,No,No
-CLM01001,Single-vehicle accident,Major,No,No
-CLM01506,Vandalism,Minor,No,No
-CLM00157,Single-vehicle accident,Moderate,No,No
+CLM00097,Vandalism,Minor,No,No
+CLM01001,Multi-vehicle collision,Moderate,No,No
+CLM01506,Vandalism,Unclear,No,No
+CLM00157,Multi-vehicle collision,Moderate,No,No
 CLM00420,Multi-vehicle collision,Moderate,No,No
 CLM01803,Vandalism,Minor,No,No
-CLM00478,Vandalism,Major,No,No
+CLM00478,Vandalism,Minor,No,No
 CLM01856,Multi-vehicle collision,Major,No,No
 CLM00669,Parked vehicle damage,Minor,No,No
-CLM01418,Multi-vehicle collision,Major,No,No
+CLM01418,Single-vehicle accident,Major,No,No
 CLM01872,Multi-vehicle collision,Moderate,No,No
 CLM01300,Multi-vehicle collision,Major,No,No
 CLM00448,Multi-vehicle collision,Minor,No,No
 CLM00554,Parked vehicle damage,Minor,No,No
 CLM00179,Multi-vehicle collision,Moderate,No,No
 CLM00391,Multi-vehicle collision,Moderate,No,No
-CLM00579,Single-vehicle accident,Minor,No,No
+CLM00579,Single-vehicle accident,Moderate,No,No
 CLM01478,Single-vehicle accident,Minor,No,No
 CLM01707,Vandalism,Minor,No,No
 CLM01288,Multi-vehicle collision,Moderate,No,No
-CLM01645,Multi-vehicle collision,Major,No,No
-CLM01024,Single-vehicle accident,Major,No,No
+CLM01645,Multi-vehicle collision,Moderate,No,No
+CLM01024,Single-vehicle accident,Moderate,No,No
 CLM00821,Single-vehicle accident,Major,No,No
 CLM01825,Multi-vehicle collision,Major,No,No
 CLM00985,Vandalism,Minor,No,No
 CLM01339,Multi-vehicle collision,Moderate,No,No
-CLM00665,Single-vehicle accident,Minor,No,No
+CLM00665,Unclear,Minor,No,No
 CLM00143,Parked vehicle damage,Minor,No,No
 CLM01517,Single-vehicle accident,Moderate,No,No
 CLM01430,Single-vehicle accident,Major,No,No
 CLM00865,Multi-vehicle collision,Minor,No,No
-CLM00422,Single-vehicle accident,Minor,No,No
-CLM00637,Multi-vehicle collision,Major,No,No
-CLM01407,Vandalism,Major,No,No
+CLM00422,Unclear,Minor,No,No
+CLM00637,Parked vehicle damage,Major,No,No
+CLM01407,Vandalism,Moderate,No,No
 CLM00800,Multi-vehicle collision,Major,No,No
-CLM01404,Multi-vehicle collision,Major,No,No
-CLM00616,Single-vehicle accident,Moderate,No,No
+CLM01404,Multi-vehicle collision,Moderate,No,No
+CLM00616,Parked vehicle damage,Moderate,No,No
 CLM00295,Single-vehicle accident,Minor,No,No
 CLM00924,Multi-vehicle collision,Moderate,No,No
 CLM01269,Single-vehicle accident,Minor,No,No
@@ -907,86 +907,86 @@ CLM00042,Single-vehicle accident,Minor,No,No
 CLM01802,Multi-vehicle collision,Moderate,No,No
 CLM01934,Single-vehicle accident,Minor,No,No
 CLM00132,Multi-vehicle collision,Moderate,No,No
-CLM01002,Single-vehicle accident,Minor,No,No
+CLM01002,Parked vehicle damage,Minor,No,No
 CLM01158,Multi-vehicle collision,Moderate,No,No
-CLM01095,Single-vehicle accident,Minor,No,No
+CLM01095,Unclear,Minor,No,No
 CLM01855,Multi-vehicle collision,Major,No,No
-CLM01345,Single-vehicle accident,Minor,No,No
+CLM01345,Unclear,Minor,No,No
 CLM01499,Vandalism,Minor,No,No
 CLM00165,Multi-vehicle collision,Minor,No,No
 CLM00725,Single-vehicle accident,Moderate,No,No
 CLM00291,Multi-vehicle collision,Minor,No,No
-CLM01209,Single-vehicle accident,Minor,No,No
+CLM01209,Unclear,Minor,No,No
 CLM01589,Parked vehicle damage,Minor,No,No
 CLM01897,Parked vehicle damage,Minor,No,No
 CLM01642,Vandalism,Minor,No,No
 CLM01362,Parked vehicle damage,Minor,No,No
 CLM00779,Single-vehicle accident,Moderate,No,No
 CLM00840,Single-vehicle accident,Major,No,No
-CLM00349,Multi-vehicle collision,Major,No,No
+CLM00349,Multi-vehicle collision,Moderate,No,No
 CLM01945,Multi-vehicle collision,Minor,No,No
 CLM00572,Multi-vehicle collision,Moderate,No,No
 CLM00918,Multi-vehicle collision,Moderate,No,No
-CLM00977,Multi-vehicle collision,Major,No,No
+CLM00977,Multi-vehicle collision,Moderate,No,No
 CLM01914,Multi-vehicle collision,Minor,No,No
 CLM01469,Parked vehicle damage,Minor,No,No
-CLM01592,Single-vehicle accident,Minor,No,No
+CLM01592,Unclear,Minor,No,No
 CLM01318,Parked vehicle damage,Minor,No,No
-CLM01845,Parked vehicle damage,Moderate,No,No
+CLM01845,Vandalism,Moderate,No,No
 CLM00137,Single-vehicle accident,Moderate,No,No
 CLM00459,Multi-vehicle collision,Moderate,No,No
-CLM00376,Parked vehicle damage,Minor,No,No
+CLM00376,Parked vehicle damage,Moderate,No,No
 CLM01343,Single-vehicle accident,Moderate,No,No
-CLM00334,Single-vehicle accident,Major,Yes,No
+CLM00334,Single-vehicle accident,Moderate,Yes,No
 CLM01160,Multi-vehicle collision,Moderate,No,No
 CLM01761,Parked vehicle damage,Minor,No,No
-CLM01458,Single-vehicle accident,Major,No,No
+CLM01458,Single-vehicle accident,Moderate,No,No
 CLM00817,Multi-vehicle collision,Major,No,No
-CLM01115,Single-vehicle accident,Minor,No,No
-CLM01006,Single-vehicle accident,Minor,No,No
+CLM01115,Parked vehicle damage,Minor,No,No
+CLM01006,Vandalism,Minor,No,No
 CLM01857,Multi-vehicle collision,Minor,No,No
 CLM01955,Single-vehicle accident,Major,No,No
-CLM01851,Single-vehicle accident,Moderate,No,No
+CLM01851,Multi-vehicle collision,Moderate,No,No
 CLM00911,Unclear,Unclear,Unclear,Unclear
 CLM01930,Multi-vehicle collision,Minor,No,No
-CLM01126,Single-vehicle accident,Minor,No,No
+CLM01126,Multi-vehicle collision,Minor,No,No
 CLM00329,Parked vehicle damage,Minor,No,No
-CLM01248,Parked vehicle damage,Minor,No,No
+CLM01248,Unclear,Minor,No,No
 CLM00319,Multi-vehicle collision,Major,No,No
 CLM01690,Vandalism,Minor,No,No
 CLM01359,Parked vehicle damage,Moderate,No,No
 CLM01733,Multi-vehicle collision,Moderate,No,No
-CLM00168,Single-vehicle accident,Major,No,No
-CLM00013,Parked vehicle damage,Minor,No,No
-CLM01927,Single-vehicle accident,Minor,No,No
+CLM00168,Parked vehicle damage,Moderate,No,No
+CLM00013,Vandalism,Minor,No,No
+CLM01927,Unclear,Minor,No,No
 CLM00172,Multi-vehicle collision,Major,No,No
-CLM00650,Single-vehicle accident,Minor,No,No
+CLM00650,Unclear,Minor,No,No
 CLM01062,Parked vehicle damage,Minor,No,No
-CLM00261,Single-vehicle accident,Minor,No,No
-CLM01367,Multi-vehicle collision,Minor,No,No
+CLM00261,Multi-vehicle collision,Minor,No,No
+CLM01367,Multi-vehicle collision,Unclear,No,No
 CLM01549,Multi-vehicle collision,Major,No,No
-CLM00902,Single-vehicle accident,Minor,No,No
-CLM00673,Parked vehicle damage,Minor,No,No
+CLM00902,Unclear,Minor,No,No
+CLM00673,Parked vehicle damage,Unclear,No,No
 CLM00259,Multi-vehicle collision,Moderate,No,No
 CLM00845,Multi-vehicle collision,Major,No,No
 CLM00868,Multi-vehicle collision,Moderate,No,No
-CLM01800,Multi-vehicle collision,Major,No,No
+CLM01800,Single-vehicle accident,Major,No,No
 CLM00139,Single-vehicle accident,Moderate,No,No
 CLM00894,Parked vehicle damage,Minor,No,No
-CLM01838,Single-vehicle accident,Moderate,No,No
+CLM01838,Vandalism,Moderate,No,No
 CLM00550,Multi-vehicle collision,Moderate,No,No
 CLM00320,Multi-vehicle collision,Minor,No,No
 CLM01527,Multi-vehicle collision,Moderate,No,No
-CLM01806,Multi-vehicle collision,Moderate,No,No
-CLM01178,Single-vehicle accident,Minor,No,No
-CLM00559,Single-vehicle accident,Minor,No,No
-CLM00140,Multi-vehicle collision,Moderate,No,No
+CLM01806,Multi-vehicle collision,Unclear,No,No
+CLM01178,Multi-vehicle collision,Minor,No,No
+CLM00559,Vandalism,Minor,No,No
+CLM00140,Multi-vehicle collision,Minor,No,No
 CLM01735,Single-vehicle accident,Moderate,No,No
 CLM00532,Parked vehicle damage,Minor,No,No
-CLM00225,Multi-vehicle collision,Major,No,No
+CLM00225,Multi-vehicle collision,Moderate,No,No
 CLM00724,Multi-vehicle collision,Moderate,No,No
 CLM00787,Parked vehicle damage,Minor,No,No
-CLM01718,Single-vehicle accident,Minor,Yes,No
+CLM01718,Unclear,Minor,Yes,No
 CLM01008,Parked vehicle damage,Minor,No,No
 CLM00410,Multi-vehicle collision,Minor,No,No
 CLM00326,Single-vehicle accident,Minor,No,No
@@ -996,55 +996,55 @@ CLM01263,Vandalism,Minor,No,No
 CLM01946,Multi-vehicle collision,Minor,No,No
 CLM00026,Vandalism,Minor,No,No
 CLM01859,Multi-vehicle collision,Major,No,No
-CLM00715,Single-vehicle accident,Major,No,No
+CLM00715,Single-vehicle accident,Moderate,No,No
 CLM01010,Single-vehicle accident,Major,No,No
-CLM00194,Multi-vehicle collision,Major,No,No
+CLM00194,Single-vehicle accident,Major,No,No
 CLM00441,Multi-vehicle collision,Moderate,No,No
 CLM00574,Single-vehicle accident,Moderate,No,No
-CLM00947,Single-vehicle accident,Minor,No,No
-CLM00998,Single-vehicle accident,Moderate,No,Yes
+CLM00947,Vandalism,Minor,No,No
+CLM00998,Multi-vehicle collision,Moderate,No,Yes
 CLM00504,Multi-vehicle collision,Minor,No,No
-CLM00606,Multi-vehicle collision,Minor,No,No
+CLM00606,Vandalism,Minor,No,No
 CLM01717,Multi-vehicle collision,Major,No,No
 CLM01164,Multi-vehicle collision,Moderate,No,No
 CLM01787,Multi-vehicle collision,Minor,No,Yes
 CLM00847,Multi-vehicle collision,Moderate,No,No
 CLM00004,Multi-vehicle collision,Major,No,No
-CLM01287,Parked vehicle damage,Minor,No,No
-CLM01223,Single-vehicle accident,Moderate,No,No
+CLM01287,Unclear,Minor,No,No
+CLM01223,Multi-vehicle collision,Moderate,No,No
 CLM00468,Single-vehicle accident,Minor,No,No
-CLM00322,Single-vehicle accident,Major,No,No
+CLM00322,Single-vehicle accident,Moderate,No,No
 CLM00006,Parked vehicle damage,Minor,Yes,No
-CLM00223,Multi-vehicle collision,Major,No,No
-CLM01375,Multi-vehicle collision,Minor,No,No
-CLM00548,Multi-vehicle collision,Minor,No,No
+CLM00223,Multi-vehicle collision,Moderate,No,No
+CLM01375,Single-vehicle accident,Minor,No,No
+CLM00548,Parked vehicle damage,Minor,No,No
 CLM00229,Parked vehicle damage,Minor,No,No
 CLM00040,Multi-vehicle collision,Minor,No,No
 CLM00543,Multi-vehicle collision,Moderate,No,No
 CLM00243,Multi-vehicle collision,Major,No,No
 CLM00899,Multi-vehicle collision,Minor,Yes,No
 CLM01134,Parked vehicle damage,Minor,No,No
-CLM01449,Single-vehicle accident,Major,No,No
+CLM01449,Parked vehicle damage,Moderate,No,No
 CLM01869,Parked vehicle damage,Minor,No,No
-CLM00843,Single-vehicle accident,Minor,No,No
-CLM01419,Single-vehicle accident,Minor,No,No
-CLM01654,Parked vehicle damage,Minor,No,No
-CLM01970,Single-vehicle accident,Minor,No,No
+CLM00843,Parked vehicle damage,Minor,No,No
+CLM01419,Multi-vehicle collision,Minor,No,No
+CLM01654,Unclear,Minor,No,No
+CLM01970,Parked vehicle damage,Minor,No,No
 CLM00662,Unclear,Unclear,Unclear,Unclear
 CLM01211,Parked vehicle damage,Major,No,No
 CLM00315,Multi-vehicle collision,Moderate,No,No
 CLM00692,Parked vehicle damage,Minor,No,No
-CLM01504,Vandalism,Major,No,No
-CLM00425,Single-vehicle accident,Minor,No,No
+CLM01504,Vandalism,Moderate,No,No
+CLM00425,Unclear,Minor,No,No
 CLM00595,Multi-vehicle collision,Moderate,No,No
 CLM01964,Multi-vehicle collision,Major,No,No
-CLM00623,Single-vehicle accident,Minor,No,No
-CLM01171,Single-vehicle accident,Minor,No,No
-CLM01044,Single-vehicle accident,Minor,No,No
+CLM00623,Multi-vehicle collision,Minor,No,No
+CLM01171,Vandalism,Minor,No,No
+CLM01044,Unclear,Minor,No,No
 CLM00228,Multi-vehicle collision,Minor,No,No
-CLM01118,Single-vehicle accident,Major,No,No
+CLM01118,Single-vehicle accident,Moderate,No,No
 CLM01332,Vandalism,Minor,Yes,No
-CLM01316,Single-vehicle accident,Major,No,No
+CLM01316,Unclear,Moderate,No,No
 CLM00067,Parked vehicle damage,Minor,No,No
 CLM00025,Multi-vehicle collision,Minor,No,No
 CLM00145,Multi-vehicle collision,Moderate,Yes,No
@@ -1052,9 +1052,9 @@ CLM00537,Multi-vehicle collision,Minor,No,No
 CLM00812,Single-vehicle accident,Major,No,No
 CLM01467,Single-vehicle accident,Moderate,No,No
 CLM00086,Multi-vehicle collision,Major,No,No
-CLM01661,Single-vehicle accident,Minor,No,No
-CLM01646,Multi-vehicle collision,Major,No,No
-CLM01805,Single-vehicle accident,Minor,No,No
+CLM01661,Unclear,Minor,No,No
+CLM01646,Multi-vehicle collision,Moderate,No,No
+CLM01805,Unclear,Minor,No,No
 CLM01818,Multi-vehicle collision,Major,No,No
 CLM01577,Vandalism,Minor,No,No
 CLM01145,Parked vehicle damage,Minor,No,No
@@ -1062,40 +1062,40 @@ CLM00363,Multi-vehicle collision,Moderate,No,No
 CLM01612,Multi-vehicle collision,Minor,No,No
 CLM01866,Multi-vehicle collision,Minor,No,No
 CLM01027,Parked vehicle damage,Moderate,No,Yes
-CLM01031,Single-vehicle accident,Major,No,No
-CLM01304,Multi-vehicle collision,Major,No,No
+CLM01031,Single-vehicle accident,Moderate,No,No
+CLM01304,Multi-vehicle collision,Moderate,No,No
 CLM01356,Multi-vehicle collision,Major,No,No
-CLM01731,Vandalism,Major,No,No
+CLM01731,Vandalism,Minor,No,No
 CLM00666,Multi-vehicle collision,Major,No,No
 CLM00365,Single-vehicle accident,Moderate,No,No
-CLM00078,Single-vehicle accident,Minor,No,No
-CLM00028,Single-vehicle accident,Minor,No,No
+CLM00078,Parked vehicle damage,Moderate,No,No
+CLM00028,Multi-vehicle collision,Minor,No,No
 CLM01437,Multi-vehicle collision,Major,No,No
-CLM00526,Multi-vehicle collision,Major,No,No
-CLM01835,Single-vehicle accident,Minor,No,No
-CLM00056,Parked vehicle damage,Minor,No,No
+CLM00526,Parked vehicle damage,Moderate,No,No
+CLM01835,Parked vehicle damage,Minor,No,No
+CLM00056,Vandalism,Minor,No,No
 CLM00639,Multi-vehicle collision,Minor,No,No
 CLM00303,Multi-vehicle collision,Major,No,No
 CLM00719,Multi-vehicle collision,Minor,No,No
 CLM00625,Single-vehicle accident,Moderate,No,No
 CLM00008,Multi-vehicle collision,Major,No,No
-CLM00804,Single-vehicle accident,Minor,No,No
-CLM01050,Single-vehicle accident,Moderate,No,No
+CLM00804,Multi-vehicle collision,Minor,No,No
+CLM01050,Multi-vehicle collision,Moderate,No,No
 CLM00337,Multi-vehicle collision,Moderate,No,No
 CLM00048,Vandalism,Minor,No,No
 CLM01764,Vandalism,Major,No,No
 CLM00107,Single-vehicle accident,Major,No,No
 CLM00350,Parked vehicle damage,Minor,No,No
-CLM01080,Vandalism,Major,No,No
-CLM00239,Single-vehicle accident,Major,No,No
-CLM00214,Single-vehicle accident,Minor,Yes,No
+CLM01080,Vandalism,Unclear,No,No
+CLM00239,Single-vehicle accident,Moderate,No,No
+CLM00214,Unclear,Minor,Yes,No
 CLM01776,Multi-vehicle collision,Major,No,No
 CLM01139,Vandalism,Major,No,No
 CLM00794,Single-vehicle accident,Moderate,No,No
 CLM01587,Vandalism,Minor,No,No
 CLM01583,Multi-vehicle collision,Minor,No,No
 CLM01672,Multi-vehicle collision,Major,No,No
-CLM00524,Multi-vehicle collision,Moderate,No,No
+CLM00524,Single-vehicle accident,Moderate,No,No
 CLM00233,Single-vehicle accident,Minor,Yes,No
 CLM00645,Vandalism,Minor,No,No
 CLM01508,Multi-vehicle collision,Minor,No,No
@@ -1104,65 +1104,65 @@ CLM01942,Parked vehicle damage,Minor,No,No
 CLM00604,Single-vehicle accident,Minor,No,No
 CLM01330,Multi-vehicle collision,Moderate,No,No
 CLM01075,Parked vehicle damage,Minor,No,No
-CLM01305,Single-vehicle accident,Minor,No,No
+CLM01305,Vandalism,Minor,No,No
 CLM00061,Single-vehicle accident,Moderate,No,No
-CLM01264,Parked vehicle damage,Minor,No,Yes
+CLM01264,Vandalism,Minor,No,Yes
 CLM00093,Multi-vehicle collision,Moderate,No,No
 CLM00667,Multi-vehicle collision,Moderate,No,No
-CLM00281,Single-vehicle accident,Minor,No,No
-CLM01114,Multi-vehicle collision,Major,No,No
+CLM00281,Unclear,Minor,No,No
+CLM01114,Single-vehicle accident,Major,No,No
 CLM00360,Multi-vehicle collision,Minor,No,No
-CLM01129,Multi-vehicle collision,Major,No,No
+CLM01129,Multi-vehicle collision,Moderate,No,No
 CLM01170,Multi-vehicle collision,Moderate,No,No
-CLM00848,Single-vehicle accident,Major,No,No
-CLM01522,Single-vehicle accident,Minor,No,No
-CLM00111,Single-vehicle accident,Minor,No,No
+CLM00848,Single-vehicle accident,Moderate,No,No
+CLM01522,Unclear,Minor,No,No
+CLM00111,Single-vehicle accident,Moderate,No,No
 CLM00043,Single-vehicle accident,Minor,No,No
-CLM00126,Single-vehicle accident,Minor,No,No
+CLM00126,Vandalism,Minor,No,No
 CLM00205,Parked vehicle damage,Major,No,No
 CLM00053,Multi-vehicle collision,Major,No,No
 CLM00546,Multi-vehicle collision,Major,No,No
 CLM00069,Vandalism,Minor,No,No
 CLM01741,Multi-vehicle collision,Moderate,No,No
-CLM01548,Multi-vehicle collision,Moderate,No,No
-CLM00184,Parked vehicle damage,Minor,No,No
+CLM01548,Parked vehicle damage,Moderate,No,No
+CLM00184,Parked vehicle damage,Moderate,No,No
 CLM00138,Parked vehicle damage,Minor,No,No
-CLM00900,Multi-vehicle collision,Major,No,No
+CLM00900,Multi-vehicle collision,Moderate,No,No
 CLM00797,Unclear,Unclear,Unclear,Unclear
 CLM00133,Unclear,Unclear,Unclear,Unclear
 CLM00081,Single-vehicle accident,Moderate,No,No
 CLM01987,Parked vehicle damage,Minor,No,No
-CLM01541,Multi-vehicle collision,Major,No,No
-CLM00542,Parked vehicle damage,Minor,No,No
-CLM01669,Multi-vehicle collision,Major,No,No
+CLM01541,Unclear,Major,No,No
+CLM00542,Vandalism,Minor,No,No
+CLM01669,Single-vehicle accident,Major,No,No
 CLM00984,Single-vehicle accident,Moderate,No,No
-CLM00166,Single-vehicle accident,Minor,No,No
+CLM00166,Unclear,Minor,No,No
 CLM00249,Multi-vehicle collision,Minor,No,No
 CLM00447,Multi-vehicle collision,Moderate,No,No
 CLM01515,Parked vehicle damage,Minor,No,No
-CLM00859,Multi-vehicle collision,Major,No,Yes
-CLM01212,Single-vehicle accident,Minor,No,No
+CLM00859,Multi-vehicle collision,Minor,No,Yes
+CLM01212,Unclear,Minor,No,No
 CLM00098,Multi-vehicle collision,Major,No,No
 CLM01974,Single-vehicle accident,Moderate,No,No
 CLM00738,Single-vehicle accident,Major,No,No
-CLM01256,Single-vehicle accident,Major,No,No
-CLM00103,Multi-vehicle collision,Major,No,No
+CLM01256,Single-vehicle accident,Moderate,No,No
+CLM00103,Single-vehicle accident,Moderate,No,No
 CLM00435,Multi-vehicle collision,Moderate,No,No
 CLM00075,Multi-vehicle collision,Minor,No,No
-CLM01792,Single-vehicle accident,Minor,No,No
-CLM01235,Multi-vehicle collision,Major,No,No
+CLM01792,Unclear,Minor,No,No
+CLM01235,Multi-vehicle collision,Moderate,No,No
 CLM00919,Multi-vehicle collision,Major,No,No
-CLM01712,Single-vehicle accident,Major,No,No
+CLM01712,Single-vehicle accident,Moderate,No,No
 CLM01671,Vandalism,Minor,No,No
 CLM01621,Multi-vehicle collision,Major,No,No
-CLM00763,Vandalism,Major,No,No
-CLM00990,Multi-vehicle collision,Minor,No,No
+CLM00763,Vandalism,Minor,No,No
+CLM00990,Single-vehicle accident,Minor,No,No
 CLM00389,Vandalism,Minor,No,No
 CLM00236,Multi-vehicle collision,Moderate,No,No
-CLM01507,Single-vehicle accident,Minor,No,No
+CLM01507,Parked vehicle damage,Minor,No,No
 CLM00268,Multi-vehicle collision,Major,No,No
 CLM01188,Parked vehicle damage,Minor,No,No
-CLM00118,Single-vehicle accident,Minor,No,No
+CLM00118,Unclear,Minor,No,No
 CLM01607,Single-vehicle accident,Minor,No,No
 CLM00674,Vandalism,Minor,No,No
 CLM00250,Parked vehicle damage,Minor,No,No
@@ -1172,43 +1172,43 @@ CLM00095,Multi-vehicle collision,Moderate,No,No
 CLM00034,Single-vehicle accident,Major,No,No
 CLM01464,Parked vehicle damage,Minor,No,No
 CLM01668,Vandalism,Minor,No,No
-CLM00449,Single-vehicle accident,Minor,No,No
+CLM00449,Vandalism,Minor,No,No
 CLM00717,Multi-vehicle collision,Minor,No,No
-CLM01810,Multi-vehicle collision,Moderate,No,No
-CLM01518,Multi-vehicle collision,Major,No,No
-CLM00001,Multi-vehicle collision,Major,No,No
+CLM01810,Single-vehicle accident,Moderate,No,No
+CLM01518,Multi-vehicle collision,Moderate,No,No
+CLM00001,Single-vehicle accident,Major,No,No
 CLM01376,Parked vehicle damage,Minor,No,No
 CLM01102,Parked vehicle damage,Minor,No,No
 CLM01109,Unclear,Unclear,Unclear,Unclear
-CLM01227,Single-vehicle accident,Minor,No,No
+CLM01227,Parked vehicle damage,Minor,No,No
 CLM00083,Multi-vehicle collision,Minor,No,No
-CLM01289,Parked vehicle damage,Minor,No,No
+CLM01289,Vandalism,Minor,No,No
 CLM00677,Multi-vehicle collision,Moderate,No,No
-CLM01921,Multi-vehicle collision,Major,No,No
+CLM01921,Single-vehicle accident,Major,No,No
 CLM01047,Multi-vehicle collision,Major,No,No
-CLM00771,Single-vehicle accident,Minor,No,No
+CLM00771,Unclear,Minor,No,No
 CLM01947,Single-vehicle accident,Major,No,No
 CLM01281,Multi-vehicle collision,Moderate,No,No
-CLM01581,Vandalism,Major,No,No
+CLM01581,Vandalism,Unclear,No,No
 CLM01489,Multi-vehicle collision,Major,No,No
-CLM00405,Single-vehicle accident,Minor,No,No
+CLM00405,Unclear,Minor,No,No
 CLM01728,Multi-vehicle collision,Minor,No,No
-CLM01299,Parked vehicle damage,Major,No,No
+CLM01299,Parked vehicle damage,Moderate,No,No
 CLM01341,Multi-vehicle collision,Minor,No,No
 CLM00105,Single-vehicle accident,Minor,No,No
 CLM00689,Single-vehicle accident,Minor,No,No
-CLM01306,Single-vehicle accident,Minor,No,No
-CLM00827,Multi-vehicle collision,Major,No,No
+CLM01306,Vandalism,Minor,No,No
+CLM00827,Single-vehicle accident,Major,No,No
 CLM00063,Parked vehicle damage,Minor,No,No
 CLM00853,Multi-vehicle collision,Minor,No,No
-CLM01354,Multi-vehicle collision,Major,No,No
+CLM01354,Multi-vehicle collision,Moderate,No,No
 CLM00224,Single-vehicle accident,Moderate,No,No
-CLM00146,Single-vehicle accident,Minor,No,No
+CLM00146,Multi-vehicle collision,Minor,No,No
 CLM01089,Vandalism,Minor,No,No
 CLM00374,Multi-vehicle collision,Minor,No,No
-CLM01421,Single-vehicle accident,Minor,No,No
+CLM01421,Multi-vehicle collision,Minor,No,No
 CLM01143,Parked vehicle damage,Minor,No,No
-CLM01827,Vandalism,Minor,No,No
+CLM01827,Vandalism,Moderate,No,No
 CLM01495,Parked vehicle damage,Minor,No,No
 CLM01602,Multi-vehicle collision,Moderate,No,No
 CLM01271,Multi-vehicle collision,Minor,No,No
@@ -1218,53 +1218,53 @@ CLM00709,Single-vehicle accident,Major,No,No
 CLM00256,Single-vehicle accident,Moderate,No,No
 CLM00883,Parked vehicle damage,Minor,No,No
 CLM00390,Single-vehicle accident,Major,No,No
-CLM00909,Single-vehicle accident,Minor,No,No
-CLM00925,Single-vehicle accident,Minor,No,No
-CLM01704,Parked vehicle damage,Minor,No,No
+CLM00909,Multi-vehicle collision,Minor,No,No
+CLM00925,Parked vehicle damage,Minor,No,No
+CLM01704,Parked vehicle damage,Moderate,No,No
 CLM01233,Multi-vehicle collision,Moderate,No,No
-CLM00461,Vandalism,Major,No,No
-CLM01270,Single-vehicle accident,Minor,No,No
+CLM00461,Vandalism,Unclear,No,No
+CLM01270,Multi-vehicle collision,Minor,No,No
 CLM01760,Multi-vehicle collision,Moderate,No,No
-CLM01169,Multi-vehicle collision,Moderate,No,No
+CLM01169,Parked vehicle damage,Moderate,No,No
 CLM00959,Multi-vehicle collision,Minor,No,No
 CLM00502,Multi-vehicle collision,Major,No,No
-CLM00740,Multi-vehicle collision,Major,No,No
-CLM01850,Single-vehicle accident,Major,No,No
+CLM00740,Multi-vehicle collision,Moderate,No,No
+CLM01850,Single-vehicle accident,Moderate,No,No
 CLM00869,Unclear,Unclear,Unclear,Unclear
 CLM00732,Parked vehicle damage,Minor,No,No
 CLM00540,Parked vehicle damage,Minor,No,No
 CLM01202,Multi-vehicle collision,Moderate,No,No
-CLM00698,Single-vehicle accident,Major,No,No
+CLM00698,Multi-vehicle collision,Moderate,No,No
 CLM01393,Multi-vehicle collision,Major,No,No
 CLM01377,Single-vehicle accident,Moderate,No,No
 CLM01146,Parked vehicle damage,Minor,No,No
 CLM01032,Multi-vehicle collision,Minor,No,No
 CLM00373,Multi-vehicle collision,Moderate,No,No
 CLM00668,Multi-vehicle collision,Major,No,No
-CLM01526,Multi-vehicle collision,Major,No,No
-CLM00358,Multi-vehicle collision,Major,No,No
+CLM01526,Parked vehicle damage,Moderate,No,No
+CLM00358,Multi-vehicle collision,Moderate,No,No
 CLM00968,Multi-vehicle collision,Minor,No,No
 CLM00784,Multi-vehicle collision,Minor,No,No
-CLM00736,Multi-vehicle collision,Major,No,No
-CLM01036,Parked vehicle damage,Minor,No,No
+CLM00736,Multi-vehicle collision,Moderate,No,No
+CLM01036,Unclear,Minor,No,No
 CLM00971,Multi-vehicle collision,Minor,No,No
 CLM01525,Multi-vehicle collision,Moderate,No,No
 CLM01487,Multi-vehicle collision,Moderate,No,No
 CLM01524,Multi-vehicle collision,Major,No,No
-CLM01491,Vandalism,Major,No,No
+CLM01491,Vandalism,Minor,No,No
 CLM01643,Multi-vehicle collision,Moderate,No,No
-CLM01253,Single-vehicle accident,Minor,No,No
-CLM01694,Vandalism,Minor,No,No
-CLM01750,Parked vehicle damage,Major,No,Yes
+CLM01253,Unclear,Minor,No,No
+CLM01694,Vandalism,Moderate,No,No
+CLM01750,Parked vehicle damage,Moderate,No,Yes
 CLM01237,Multi-vehicle collision,Minor,No,No
 CLM00886,Multi-vehicle collision,Major,No,No
-CLM00080,Single-vehicle accident,Major,No,No
-CLM01173,Parked vehicle damage,Minor,No,No
-CLM00815,Vandalism,Major,No,No
-CLM01286,Multi-vehicle collision,Minor,No,No
+CLM00080,Single-vehicle accident,Moderate,No,No
+CLM01173,Single-vehicle accident,Minor,No,No
+CLM00815,Vandalism,Moderate,No,No
+CLM01286,Parked vehicle damage,Minor,No,No
 CLM00672,Multi-vehicle collision,Moderate,No,No
-CLM01532,Vandalism,Major,No,No
-CLM00058,Multi-vehicle collision,Moderate,No,No
+CLM01532,Vandalism,Moderate,No,No
+CLM00058,Parked vehicle damage,Moderate,No,No
 CLM00134,Multi-vehicle collision,Moderate,No,No
 CLM01141,Multi-vehicle collision,Moderate,No,No
 CLM00934,Multi-vehicle collision,Moderate,No,No
@@ -1274,27 +1274,27 @@ CLM01215,Multi-vehicle collision,Moderate,No,No
 CLM00505,Single-vehicle accident,Minor,No,No
 CLM01775,Multi-vehicle collision,Major,No,No
 CLM00348,Vandalism,Minor,No,No
-CLM00387,Parked vehicle damage,Minor,No,No
-CLM01025,Single-vehicle accident,Minor,No,No
+CLM00387,Parked vehicle damage,Moderate,No,No
+CLM01025,Multi-vehicle collision,Minor,No,No
 CLM00895,Single-vehicle accident,Moderate,No,No
 CLM00829,Parked vehicle damage,Minor,No,No
-CLM01893,Single-vehicle accident,Minor,No,No
+CLM01893,Parked vehicle damage,Minor,No,No
 CLM00476,Vandalism,Minor,No,No
 CLM01471,Multi-vehicle collision,Major,No,No
-CLM01448,Single-vehicle accident,Minor,No,No
+CLM01448,Unclear,Minor,No,No
 CLM01582,Single-vehicle accident,Moderate,No,No
-CLM00653,Single-vehicle accident,Minor,No,No
-CLM00173,Single-vehicle accident,Major,No,No
-CLM01150,Single-vehicle accident,Minor,No,No
+CLM00653,Vandalism,Minor,No,No
+CLM00173,Single-vehicle accident,Moderate,No,No
+CLM01150,Unclear,Minor,No,No
 CLM00039,Single-vehicle accident,Moderate,No,No
 CLM00714,Vandalism,Moderate,No,No
 CLM00091,Multi-vehicle collision,Major,No,No
 CLM01937,Single-vehicle accident,Minor,No,No
-CLM01206,Single-vehicle accident,Minor,No,No
+CLM01206,Multi-vehicle collision,Minor,No,No
 CLM00876,Multi-vehicle collision,Moderate,No,No
 CLM01352,Parked vehicle damage,Minor,No,No
 CLM01890,Vandalism,Minor,No,No
-CLM01094,Single-vehicle accident,Minor,No,No
+CLM01094,Unclear,Minor,No,No
 CLM01156,Vandalism,Minor,No,No
 CLM01782,Multi-vehicle collision,Major,No,No
 CLM01959,Multi-vehicle collision,Moderate,No,No
@@ -1302,15 +1302,15 @@ CLM00500,Multi-vehicle collision,Minor,No,No
 CLM00339,Single-vehicle accident,Major,No,No
 CLM01189,Multi-vehicle collision,Major,Yes,No
 CLM00029,Single-vehicle accident,Major,No,No
-CLM01218,Single-vehicle accident,Minor,No,No
+CLM01218,Multi-vehicle collision,Minor,No,No
 CLM01400,Single-vehicle accident,Minor,No,No
-CLM01821,Unclear,Major,No,Yes
-CLM00946,Single-vehicle accident,Minor,No,No
+CLM01821,Multi-vehicle collision,Major,No,Yes
+CLM00946,Vandalism,Minor,No,No
 CLM00170,Multi-vehicle collision,Moderate,No,No
-CLM01405,Single-vehicle accident,Major,No,No
+CLM01405,Single-vehicle accident,Moderate,No,No
 CLM01198,Parked vehicle damage,Minor,No,No
 CLM01254,Multi-vehicle collision,Minor,No,No
-CLM01614,Single-vehicle accident,Minor,No,No
+CLM01614,Unclear,Minor,No,No
 CLM00913,Parked vehicle damage,Minor,No,No
 CLM00492,Multi-vehicle collision,Minor,No,No
 CLM00954,Parked vehicle damage,Minor,No,No
@@ -1325,86 +1325,86 @@ CLM01989,Single-vehicle accident,Minor,No,No
 CLM01633,Multi-vehicle collision,Minor,No,No
 CLM01157,Parked vehicle damage,Minor,No,No
 CLM01470,Multi-vehicle collision,Major,No,No
-CLM01425,Single-vehicle accident,Major,No,No
+CLM01425,Single-vehicle accident,Moderate,No,No
 CLM01628,Parked vehicle damage,Minor,Yes,No
 CLM00935,Vandalism,Minor,No,No
 CLM01210,Single-vehicle accident,Minor,No,No
-CLM01066,Parked vehicle damage,Minor,No,No
+CLM01066,Parked vehicle damage,Moderate,No,No
 CLM00109,Single-vehicle accident,Minor,No,No
 CLM01543,Vandalism,Minor,No,No
-CLM00569,Single-vehicle accident,Major,No,No
+CLM00569,Single-vehicle accident,Moderate,No,No
 CLM01168,Multi-vehicle collision,Minor,No,No
-CLM01175,Single-vehicle accident,Minor,No,No
+CLM01175,Multi-vehicle collision,Minor,No,No
 CLM00891,Multi-vehicle collision,Minor,No,No
 CLM00948,Parked vehicle damage,Minor,No,No
 CLM01049,Multi-vehicle collision,Minor,No,No
-CLM01353,Multi-vehicle collision,Minor,No,No
-CLM01778,Single-vehicle accident,Minor,No,No
+CLM01353,Parked vehicle damage,Minor,No,No
+CLM01778,Multi-vehicle collision,Minor,No,No
 CLM01447,Multi-vehicle collision,Minor,No,No
 CLM00885,Multi-vehicle collision,Major,No,No
 CLM01673,Multi-vehicle collision,Major,No,No
 CLM00851,Single-vehicle accident,Minor,No,No
-CLM00735,Single-vehicle accident,Major,No,No
-CLM00718,Multi-vehicle collision,Major,No,No
+CLM00735,Single-vehicle accident,Moderate,No,No
+CLM00718,Multi-vehicle collision,Moderate,No,No
 CLM00455,Multi-vehicle collision,Major,No,No
-CLM00265,Multi-vehicle collision,Minor,No,No
+CLM00265,Parked vehicle damage,Minor,No,No
 CLM00076,Multi-vehicle collision,Moderate,No,No
 CLM01658,Multi-vehicle collision,Major,No,No
-CLM00445,Multi-vehicle collision,Major,No,No
-CLM00396,Multi-vehicle collision,Major,No,No
+CLM00445,Unclear,Major,No,No
+CLM00396,Multi-vehicle collision,Moderate,No,No
 CLM00177,Multi-vehicle collision,Minor,No,No
 CLM01043,Single-vehicle accident,Moderate,No,No
 CLM01736,Vandalism,Major,No,No
-CLM01402,Multi-vehicle collision,Major,No,No
+CLM01402,Multi-vehicle collision,Moderate,No,No
 CLM01381,Single-vehicle accident,Major,No,No
-CLM00596,Parked vehicle damage,Minor,No,No
-CLM00062,Single-vehicle accident,Major,No,No
-CLM01297,Multi-vehicle collision,Major,No,No
-CLM00873,Single-vehicle accident,Moderate,No,No
+CLM00596,Multi-vehicle collision,Minor,No,No
+CLM00062,Single-vehicle accident,Moderate,No,No
+CLM01297,Single-vehicle accident,Major,No,No
+CLM00873,Multi-vehicle collision,Moderate,No,No
 CLM01490,Multi-vehicle collision,Moderate,No,No
-CLM01879,Parked vehicle damage,Minor,No,No
+CLM01879,Unclear,Minor,No,No
 CLM00279,Multi-vehicle collision,Moderate,No,No
-CLM00037,Multi-vehicle collision,Minor,No,No
+CLM00037,Parked vehicle damage,Minor,No,No
 CLM01976,Multi-vehicle collision,Moderate,No,No
-CLM00663,Single-vehicle accident,Minor,No,No
+CLM00663,Multi-vehicle collision,Minor,No,No
 CLM01954,Single-vehicle accident,Moderate,No,No
 CLM01445,Parked vehicle damage,Minor,No,No
-CLM00978,Vandalism,Major,No,No
-CLM01572,Single-vehicle accident,Major,No,No
+CLM00978,Vandalism,Minor,No,No
+CLM01572,Single-vehicle accident,Moderate,No,No
 CLM00739,Single-vehicle accident,Minor,No,No
 CLM00192,Parked vehicle damage,Minor,No,Yes
 CLM00920,Multi-vehicle collision,Moderate,No,No
 CLM00457,Multi-vehicle collision,Minor,No,No
 CLM00676,Parked vehicle damage,Moderate,No,No
-CLM00761,Single-vehicle accident,Moderate,No,No
+CLM00761,Multi-vehicle collision,Moderate,No,No
 CLM01808,Parked vehicle damage,Minor,No,No
 CLM01603,Parked vehicle damage,Minor,No,No
-CLM00729,Single-vehicle accident,Minor,No,No
+CLM00729,Multi-vehicle collision,Minor,No,No
 CLM00413,Single-vehicle accident,Moderate,No,No
-CLM01099,Parked vehicle damage,Minor,No,No
-CLM00826,Single-vehicle accident,Major,No,No
-CLM01640,Parked vehicle damage,Major,No,No
-CLM00617,Multi-vehicle collision,Major,No,No
+CLM01099,Parked vehicle damage,Moderate,No,No
+CLM00826,Single-vehicle accident,Moderate,No,No
+CLM01640,Multi-vehicle collision,Moderate,No,No
+CLM00617,Multi-vehicle collision,Moderate,No,No
 CLM00115,Multi-vehicle collision,Minor,No,No
 CLM00418,Vandalism,Major,No,No
-CLM01911,Single-vehicle accident,Minor,No,No
+CLM01911,Multi-vehicle collision,Minor,No,No
 CLM00970,Unclear,Unclear,Unclear,Unclear
-CLM00605,Single-vehicle accident,Major,No,No
+CLM00605,Single-vehicle accident,Moderate,No,No
 CLM01919,Multi-vehicle collision,Minor,No,No
-CLM00090,Single-vehicle accident,Major,No,No
-CLM00849,Multi-vehicle collision,Major,No,No
-CLM01520,Vandalism,Major,No,No
+CLM00090,Single-vehicle accident,Moderate,No,No
+CLM00849,Multi-vehicle collision,Moderate,No,No
+CLM01520,Vandalism,Moderate,No,No
 CLM01918,Multi-vehicle collision,Minor,No,No
-CLM00754,Single-vehicle accident,Major,No,No
+CLM00754,Single-vehicle accident,Moderate,No,No
 CLM00499,Parked vehicle damage,Moderate,No,No
-CLM01277,Single-vehicle accident,Minor,No,No
+CLM01277,Multi-vehicle collision,Minor,No,No
 CLM01326,Multi-vehicle collision,Major,No,No
-CLM00012,Multi-vehicle collision,Major,No,No
+CLM00012,Multi-vehicle collision,Moderate,No,No
 CLM00397,Single-vehicle accident,Minor,No,No
 CLM00285,Multi-vehicle collision,Moderate,No,No
 CLM01067,Parked vehicle damage,Minor,No,No
 CLM01192,Multi-vehicle collision,Moderate,No,No
-CLM01745,Multi-vehicle collision,Major,No,No
+CLM01745,Multi-vehicle collision,Moderate,No,No
 CLM00691,Multi-vehicle collision,Moderate,No,No
 CLM01753,Multi-vehicle collision,Major,No,No
 CLM01876,Single-vehicle accident,Moderate,No,No
@@ -1412,59 +1412,59 @@ CLM00690,Parked vehicle damage,Minor,No,No
 CLM00852,Parked vehicle damage,Minor,No,No
 CLM00160,Multi-vehicle collision,Major,No,No
 CLM00896,Single-vehicle accident,Major,No,No
-CLM01576,Parked vehicle damage,Moderate,No,No
+CLM01576,Parked vehicle damage,Minor,No,No
 CLM00258,Single-vehicle accident,Minor,No,No
-CLM00336,Single-vehicle accident,Minor,No,No
-CLM01880,Single-vehicle accident,Minor,No,No
+CLM00336,Parked vehicle damage,Minor,No,No
+CLM01880,Unclear,Minor,No,No
 CLM01040,Multi-vehicle collision,Minor,No,No
 CLM00516,Single-vehicle accident,Moderate,No,No
 CLM01349,Multi-vehicle collision,Major,No,No
 CLM01016,Multi-vehicle collision,Moderate,No,No
-CLM00769,Single-vehicle accident,Major,No,No
-CLM01747,Multi-vehicle collision,Minor,No,No
+CLM00769,Single-vehicle accident,Minor,No,No
+CLM01747,Single-vehicle accident,Minor,No,No
 CLM00762,Multi-vehicle collision,Moderate,No,No
-CLM01247,Single-vehicle accident,Minor,No,No
+CLM01247,Single-vehicle accident,Moderate,No,No
 CLM01204,Parked vehicle damage,Minor,Yes,No
-CLM01468,Single-vehicle accident,Minor,No,No
-CLM01984,Single-vehicle accident,Major,No,No
+CLM01468,Vandalism,Minor,No,No
+CLM01984,Single-vehicle accident,Moderate,No,No
 CLM00522,Unclear,Unclear,Unclear,Unclear
 CLM00023,Multi-vehicle collision,Moderate,No,No
 CLM00357,Parked vehicle damage,Minor,No,No
 CLM01278,Multi-vehicle collision,Major,No,No
-CLM01313,Single-vehicle accident,Major,No,No
+CLM01313,Multi-vehicle collision,Moderate,No,No
 CLM01683,Multi-vehicle collision,Major,No,No
 CLM00341,Vandalism,Minor,No,No
 CLM00432,Multi-vehicle collision,Major,No,No
-CLM00474,Single-vehicle accident,Minor,No,No
+CLM00474,Unclear,Minor,No,No
 CLM00218,Multi-vehicle collision,Moderate,No,No
-CLM00912,Multi-vehicle collision,Moderate,No,No
-CLM01228,Single-vehicle accident,Minor,No,No
+CLM00912,Multi-vehicle collision,Minor,No,No
+CLM01228,Vandalism,Minor,No,No
 CLM01597,Multi-vehicle collision,Major,No,No
 CLM01012,Multi-vehicle collision,Major,No,No
 CLM01950,Multi-vehicle collision,Minor,No,No
 CLM00094,Parked vehicle damage,Minor,No,No
 CLM01009,Multi-vehicle collision,Moderate,No,No
 CLM01071,Vandalism,Minor,No,No
-CLM01093,Multi-vehicle collision,Major,No,No
-CLM01915,Single-vehicle accident,Minor,No,No
+CLM01093,Single-vehicle accident,Major,No,No
+CLM01915,Unclear,Minor,No,No
 CLM01309,Single-vehicle accident,Major,No,No
-CLM00697,Vandalism,Major,No,No
-CLM01828,Single-vehicle accident,Minor,No,No
+CLM00697,Vandalism,Moderate,No,No
+CLM01828,Unclear,Minor,No,No
 CLM00997,Single-vehicle accident,Minor,No,No
-CLM00154,Unclear,Major,No,No
+CLM00154,Single-vehicle accident,Major,No,No
 CLM01100,Single-vehicle accident,Major,No,No
 CLM01719,Parked vehicle damage,Major,No,No
 CLM01998,Multi-vehicle collision,Moderate,No,No
 CLM00790,Single-vehicle accident,Moderate,No,No
 CLM00581,Vandalism,Minor,No,No
-CLM00704,Multi-vehicle collision,Major,No,No
+CLM00704,Unclear,Major,No,No
 CLM01213,Multi-vehicle collision,Minor,No,No
 CLM01296,Multi-vehicle collision,Moderate,No,No
 CLM01666,Parked vehicle damage,Minor,No,No
 CLM01261,Vandalism,Minor,No,No
 CLM00488,Multi-vehicle collision,Minor,No,No
 CLM00560,Parked vehicle damage,Minor,No,No
-CLM01142,Multi-vehicle collision,Major,No,No
+CLM01142,Parked vehicle damage,Moderate,No,No
 CLM01120,Multi-vehicle collision,Moderate,No,No
 CLM00802,Parked vehicle damage,Minor,Yes,No
 CLM00513,Single-vehicle accident,Minor,No,No
@@ -1472,61 +1472,61 @@ CLM00634,Single-vehicle accident,Major,No,No
 CLM01922,Multi-vehicle collision,Moderate,No,No
 CLM01788,Single-vehicle accident,Minor,No,No
 CLM01546,Multi-vehicle collision,Moderate,No,No
-CLM01151,Single-vehicle accident,Minor,No,No
+CLM01151,Parked vehicle damage,Minor,No,No
 CLM00791,Multi-vehicle collision,Major,No,No
 CLM00117,Multi-vehicle collision,Minor,No,No
-CLM00741,Single-vehicle accident,Moderate,No,No
+CLM00741,Multi-vehicle collision,Moderate,No,No
 CLM01691,Vandalism,Minor,No,No
-CLM01082,Single-vehicle accident,Minor,No,No
-CLM00831,Multi-vehicle collision,Major,No,No
-CLM00120,Vandalism,Major,Yes,No
+CLM01082,Unclear,Minor,No,No
+CLM00831,Multi-vehicle collision,Moderate,No,No
+CLM00120,Vandalism,Unclear,Yes,No
 CLM00657,Multi-vehicle collision,Moderate,No,No
 CLM01908,Multi-vehicle collision,Major,No,No
 CLM00636,Parked vehicle damage,Minor,Yes,No
-CLM00370,Single-vehicle accident,Minor,No,No
+CLM00370,Unclear,Minor,No,No
 CLM00269,Multi-vehicle collision,Major,No,No
 CLM00656,Single-vehicle accident,Major,No,No
-CLM00936,Single-vehicle accident,Major,No,Yes
-CLM00823,Single-vehicle accident,Minor,No,No
-CLM00867,Vandalism,Minor,No,No
+CLM00936,Single-vehicle accident,Moderate,No,Yes
+CLM00823,Single-vehicle accident,Unclear,No,No
+CLM00867,Vandalism,Unclear,No,No
 CLM00047,Parked vehicle damage,Minor,No,No
-CLM01374,Single-vehicle accident,Minor,No,No
-CLM01709,Single-vehicle accident,Major,No,No
-CLM00992,Single-vehicle accident,Minor,No,No
-CLM00877,Single-vehicle accident,Minor,No,No
-CLM00774,Single-vehicle accident,Minor,No,No
-CLM01220,Vandalism,Minor,No,No
-CLM02000,Parked vehicle damage,Minor,No,No
+CLM01374,Unclear,Minor,No,No
+CLM01709,Single-vehicle accident,Moderate,No,No
+CLM00992,Vandalism,Minor,No,No
+CLM00877,Vandalism,Minor,No,No
+CLM00774,Vandalism,Minor,No,No
+CLM01220,Vandalism,Unclear,No,No
+CLM02000,Vandalism,Minor,No,No
 CLM00005,Single-vehicle accident,Minor,No,No
-CLM01004,Vandalism,Major,No,No
+CLM01004,Vandalism,Moderate,No,No
 CLM01724,Multi-vehicle collision,Moderate,No,No
-CLM00264,Single-vehicle accident,Moderate,No,No
+CLM00264,Multi-vehicle collision,Moderate,No,No
 CLM01570,Single-vehicle accident,Minor,No,No
 CLM01831,Vandalism,Minor,Yes,No
 CLM00444,Multi-vehicle collision,Minor,No,No
 CLM01003,Parked vehicle damage,Minor,No,No
 CLM01078,Multi-vehicle collision,Moderate,No,No
-CLM00838,Single-vehicle accident,Major,No,No
+CLM00838,Parked vehicle damage,Moderate,No,No
 CLM01791,Single-vehicle accident,Minor,No,No
 CLM00305,Multi-vehicle collision,Minor,No,No
 CLM01366,Multi-vehicle collision,Moderate,No,No
 CLM01558,Vandalism,Moderate,No,No
 CLM00314,Vandalism,Major,No,No
 CLM00150,Multi-vehicle collision,Moderate,No,No
-CLM01149,Multi-vehicle collision,Major,No,No
+CLM01149,Multi-vehicle collision,Moderate,No,No
 CLM01214,Multi-vehicle collision,Minor,No,No
 CLM00575,Multi-vehicle collision,Major,No,No
 CLM00051,Multi-vehicle collision,Major,No,No
 CLM01553,Single-vehicle accident,Moderate,No,No
 CLM00727,Single-vehicle accident,Moderate,No,No
-CLM00834,Single-vehicle accident,Minor,No,No
+CLM00834,Multi-vehicle collision,Minor,No,No
 CLM01378,Parked vehicle damage,Minor,No,No
-CLM01116,Multi-vehicle collision,Major,Yes,No
+CLM01116,Single-vehicle accident,Major,Yes,No
 CLM01167,Single-vehicle accident,Minor,No,No
-CLM00471,Multi-vehicle collision,Moderate,No,No
+CLM00471,Parked vehicle damage,Moderate,No,No
 CLM00972,Multi-vehicle collision,Moderate,No,No
-CLM00654,Parked vehicle damage,Minor,No,No
-CLM00400,Single-vehicle accident,Minor,No,No
+CLM00654,Vandalism,Minor,No,No
+CLM00400,Multi-vehicle collision,Minor,No,No
 CLM00512,Single-vehicle accident,Minor,No,No
 CLM00321,Multi-vehicle collision,Major,No,No
 CLM00020,Multi-vehicle collision,Minor,No,No
@@ -1534,20 +1534,20 @@ CLM00685,Multi-vehicle collision,Moderate,No,No
 CLM00036,Multi-vehicle collision,Major,No,No
 CLM00903,Multi-vehicle collision,Minor,No,No
 CLM01779,Multi-vehicle collision,Moderate,No,No
-CLM00828,Multi-vehicle collision,Major,No,No
+CLM00828,Parked vehicle damage,Moderate,No,No
 CLM01854,Multi-vehicle collision,Minor,No,No
 CLM00408,Parked vehicle damage,Minor,No,No
-CLM00921,Multi-vehicle collision,Minor,No,No
+CLM00921,Unclear,Minor,No,No
 CLM00538,Multi-vehicle collision,Moderate,No,No
 CLM00759,Single-vehicle accident,Major,No,No
 CLM01905,Multi-vehicle collision,Moderate,No,No
-CLM01063,Vandalism,Minor,No,No
+CLM01063,Vandalism,Moderate,No,No
 CLM01200,Single-vehicle accident,Minor,Yes,No
 CLM00246,Multi-vehicle collision,Minor,No,No
 CLM01417,Multi-vehicle collision,Moderate,No,No
 CLM01128,Multi-vehicle collision,Moderate,No,No
 CLM00785,Multi-vehicle collision,Minor,No,No
-CLM01743,Multi-vehicle collision,Major,No,Yes
+CLM01743,Multi-vehicle collision,Moderate,No,Yes
 CLM00490,Multi-vehicle collision,Minor,No,No
 CLM00155,Multi-vehicle collision,Moderate,No,No
 CLM00962,Multi-vehicle collision,Moderate,No,No
@@ -1556,7 +1556,7 @@ CLM01312,Multi-vehicle collision,Major,No,No
 CLM00626,Multi-vehicle collision,Moderate,No,No
 CLM00686,Vandalism,Minor,No,No
 CLM01562,Vandalism,Minor,No,No
-CLM00570,Single-vehicle accident,Minor,No,No
+CLM00570,Multi-vehicle collision,Minor,No,No
 CLM01909,Single-vehicle accident,Major,No,No
 CLM00018,Multi-vehicle collision,Moderate,No,Yes
 CLM00128,Parked vehicle damage,Minor,No,No
@@ -1564,26 +1564,26 @@ CLM01347,Multi-vehicle collision,Moderate,No,No
 CLM01280,Multi-vehicle collision,Minor,No,No
 CLM01969,Multi-vehicle collision,Minor,No,No
 CLM00928,Single-vehicle accident,Minor,No,No
-CLM00981,Single-vehicle accident,Minor,No,No
-CLM01965,Multi-vehicle collision,Minor,No,No
+CLM00981,Unclear,Minor,No,No
+CLM01965,Parked vehicle damage,Minor,No,No
 CLM00191,Multi-vehicle collision,Moderate,No,No
-CLM01140,Multi-vehicle collision,Minor,No,No
-CLM00993,Multi-vehicle collision,Minor,No,No
+CLM01140,Unclear,Minor,No,No
+CLM00993,Parked vehicle damage,Minor,No,No
 CLM01956,Parked vehicle damage,Minor,No,No
 CLM01657,Vandalism,Minor,No,No
-CLM00607,Multi-vehicle collision,Moderate,No,No
-CLM00181,Parked vehicle damage,Major,No,No
+CLM00607,Single-vehicle accident,Moderate,No,No
+CLM00181,Parked vehicle damage,Moderate,No,No
 CLM00302,Multi-vehicle collision,Moderate,No,No
 CLM00497,Multi-vehicle collision,Major,No,No
 CLM01721,Single-vehicle accident,Moderate,No,No
 CLM01710,Parked vehicle damage,Minor,No,No
-CLM01888,Single-vehicle accident,Major,No,No
+CLM01888,Single-vehicle accident,Moderate,No,No
 CLM01992,Single-vehicle accident,Minor,No,No
-CLM00518,Multi-vehicle collision,Major,No,No
+CLM00518,Single-vehicle accident,Major,No,No
 CLM01985,Single-vehicle accident,Major,No,No
 CLM01070,Vandalism,Minor,No,No
 CLM00477,Parked vehicle damage,Minor,No,No
-CLM00158,Single-vehicle accident,Minor,No,No
+CLM00158,Unclear,Minor,No,No
 CLM01244,Single-vehicle accident,Major,No,No
 CLM01196,Multi-vehicle collision,Minor,No,No
 CLM00017,Multi-vehicle collision,Moderate,No,No
@@ -1604,16 +1604,16 @@ CLM00798,Single-vehicle accident,Minor,No,Yes
 CLM01627,Multi-vehicle collision,Major,No,No
 CLM00226,Multi-vehicle collision,Minor,No,No
 CLM00027,Multi-vehicle collision,Minor,No,No
-CLM01771,Single-vehicle accident,Minor,No,No
+CLM01771,Parked vehicle damage,Minor,No,No
 CLM00438,Multi-vehicle collision,Moderate,No,No
 CLM01949,Single-vehicle accident,Major,No,No
 CLM01389,Multi-vehicle collision,Moderate,No,No
-CLM00230,Multi-vehicle collision,Major,No,No
+CLM00230,Multi-vehicle collision,Moderate,No,No
 CLM00038,Multi-vehicle collision,Minor,No,No
 CLM00750,Single-vehicle accident,Major,No,No
 CLM01046,Multi-vehicle collision,Moderate,No,No
 CLM01399,Single-vehicle accident,Minor,No,No
-CLM00470,Single-vehicle accident,Minor,No,No
+CLM00470,Multi-vehicle collision,Minor,No,No
 CLM01693,Multi-vehicle collision,Moderate,No,No
 CLM01968,Single-vehicle accident,Minor,No,No
 CLM00688,Multi-vehicle collision,Minor,No,No
@@ -1622,45 +1622,45 @@ CLM00640,Multi-vehicle collision,Minor,No,No
 CLM01713,Multi-vehicle collision,Major,No,No
 CLM01219,Multi-vehicle collision,Moderate,No,No
 CLM01159,Multi-vehicle collision,Moderate,No,No
-CLM01416,Multi-vehicle collision,Major,No,No
+CLM01416,Multi-vehicle collision,Moderate,No,No
 CLM01528,Vandalism,Minor,No,No
 CLM01656,Multi-vehicle collision,Major,No,No
-CLM01301,Single-vehicle accident,Major,No,No
-CLM01823,Parked vehicle damage,Major,No,No
-CLM00801,Parked vehicle damage,Minor,No,No
+CLM01301,Single-vehicle accident,Moderate,No,No
+CLM01823,Parked vehicle damage,Moderate,No,No
+CLM00801,Parked vehicle damage,Moderate,No,No
 CLM01604,Single-vehicle accident,Moderate,No,No
 CLM00161,Multi-vehicle collision,Moderate,No,No
-CLM00957,Single-vehicle accident,Major,No,No
-CLM01187,Multi-vehicle collision,Minor,No,No
+CLM00957,Single-vehicle accident,Moderate,No,No
+CLM01187,Parked vehicle damage,Minor,No,No
 CLM00822,Multi-vehicle collision,Moderate,No,No
 CLM01682,Single-vehicle accident,Minor,No,No
-CLM00878,Multi-vehicle collision,Major,No,No
+CLM00878,Multi-vehicle collision,Moderate,No,No
 CLM00914,Multi-vehicle collision,Minor,No,No
-CLM00153,Single-vehicle accident,Minor,No,No
-CLM01871,Vandalism,Minor,No,No
+CLM00153,Unclear,Minor,No,No
+CLM01871,Vandalism,Moderate,No,No
 CLM01777,Single-vehicle accident,Moderate,No,No
 CLM00510,Multi-vehicle collision,Moderate,Yes,No
 CLM01136,Multi-vehicle collision,Moderate,No,No
 CLM01251,Multi-vehicle collision,Major,No,No
 CLM01684,Single-vehicle accident,Minor,No,No
 CLM00104,Multi-vehicle collision,Moderate,No,No
-CLM01446,Single-vehicle accident,Major,No,No
+CLM01446,Single-vehicle accident,Moderate,No,No
 CLM01444,Parked vehicle damage,Minor,No,No
-CLM00587,Vandalism,Major,Yes,No
+CLM00587,Vandalism,Moderate,Yes,No
 CLM01769,Multi-vehicle collision,Major,No,No
-CLM01144,Vandalism,Major,No,No
-CLM00054,Multi-vehicle collision,Moderate,No,No
+CLM01144,Vandalism,Moderate,No,No
+CLM00054,Parked vehicle damage,Moderate,No,No
 CLM00152,Multi-vehicle collision,Major,No,No
-CLM00404,Single-vehicle accident,Minor,No,No
-CLM01943,Multi-vehicle collision,Moderate,No,No
+CLM00404,Multi-vehicle collision,Minor,No,No
+CLM01943,Single-vehicle accident,Moderate,No,No
 CLM00208,Multi-vehicle collision,Minor,No,No
-CLM01895,Multi-vehicle collision,Major,No,No
+CLM01895,Single-vehicle accident,Major,No,No
 CLM01123,Parked vehicle damage,Minor,No,No
 CLM01891,Multi-vehicle collision,Moderate,No,No
-CLM00009,Parked vehicle damage,Minor,No,No
+CLM00009,Unclear,Minor,No,No
 CLM01015,Single-vehicle accident,Moderate,No,No
 CLM01907,Multi-vehicle collision,Moderate,No,No
-CLM01061,Single-vehicle accident,Minor,No,No
+CLM01061,Unclear,Minor,No,No
 CLM00453,Multi-vehicle collision,Moderate,No,No
 CLM00254,Single-vehicle accident,Major,No,No
 CLM01328,Multi-vehicle collision,Major,No,No
@@ -1672,31 +1672,31 @@ CLM01889,Parked vehicle damage,Minor,Yes,No
 CLM00624,Multi-vehicle collision,Moderate,No,No
 CLM00346,Single-vehicle accident,Moderate,No,No
 CLM01703,Multi-vehicle collision,Minor,No,No
-CLM00263,Vandalism,Minor,No,No
+CLM00263,Vandalism,Unclear,No,No
 CLM01635,Single-vehicle accident,Minor,No,No
-CLM01322,Parked vehicle damage,Minor,No,No
+CLM01322,Unclear,Minor,No,No
 CLM01439,Vandalism,Minor,Yes,No
 CLM00151,Single-vehicle accident,Minor,No,No
 CLM00473,Single-vehicle accident,Minor,No,No
-CLM00641,Single-vehicle accident,Major,No,Yes
-CLM01983,Single-vehicle accident,Minor,No,No
+CLM00641,Multi-vehicle collision,Moderate,No,Yes
+CLM01983,Vandalism,Minor,No,No
 CLM01883,Multi-vehicle collision,Moderate,No,No
-CLM00551,Multi-vehicle collision,Major,No,No
+CLM00551,Multi-vehicle collision,Moderate,No,No
 CLM01780,Parked vehicle damage,Minor,Yes,No
 CLM00929,Multi-vehicle collision,Major,No,No
 CLM00489,Parked vehicle damage,Minor,No,No
 CLM01812,Multi-vehicle collision,Minor,No,No
 CLM01172,Single-vehicle accident,Moderate,No,No
-CLM00147,Multi-vehicle collision,Major,No,No
+CLM00147,Unclear,Major,No,No
 CLM01705,Parked vehicle damage,Minor,No,Yes
 CLM01929,Single-vehicle accident,Moderate,No,No
 CLM00403,Multi-vehicle collision,Moderate,No,No
 CLM00955,Multi-vehicle collision,Major,No,No
 CLM01878,Single-vehicle accident,Moderate,No,No
-CLM00660,Single-vehicle accident,Minor,No,No
+CLM00660,Parked vehicle damage,Minor,No,No
 CLM01373,Multi-vehicle collision,Moderate,No,No
-CLM00464,Parked vehicle damage,Minor,Yes,No
-CLM01350,Vandalism,Minor,No,No
+CLM00464,Unclear,Minor,Yes,No
+CLM01350,Vandalism,Moderate,No,No
 CLM00187,Parked vehicle damage,Moderate,No,No
 CLM01148,Single-vehicle accident,Moderate,No,No
 CLM01225,Parked vehicle damage,Moderate,No,No
@@ -1707,24 +1707,24 @@ CLM01535,Parked vehicle damage,Minor,No,No
 CLM00982,Single-vehicle accident,Major,No,No
 CLM00198,Multi-vehicle collision,Moderate,No,No
 CLM01634,Multi-vehicle collision,Major,No,No
-CLM00884,Single-vehicle accident,Minor,No,No
-CLM00280,Single-vehicle accident,Minor,No,No
+CLM00884,Parked vehicle damage,Minor,No,No
+CLM00280,Multi-vehicle collision,Minor,No,No
 CLM00294,Parked vehicle damage,Minor,No,No
 CLM01824,Multi-vehicle collision,Minor,No,No
-CLM00401,Single-vehicle accident,Minor,No,No
+CLM00401,Parked vehicle damage,Minor,No,No
 CLM00123,Single-vehicle accident,Moderate,No,No
 CLM01208,Multi-vehicle collision,Minor,No,No
 CLM00203,Multi-vehicle collision,Major,No,No
-CLM01463,Multi-vehicle collision,Major,No,No
+CLM01463,Multi-vehicle collision,Moderate,No,No
 CLM00836,Single-vehicle accident,Moderate,No,No
 CLM00247,Multi-vehicle collision,Major,No,No
-CLM01440,Single-vehicle accident,Minor,No,No
+CLM01440,Single-vehicle accident,Moderate,No,No
 CLM01754,Multi-vehicle collision,Major,No,No
-CLM01902,Single-vehicle accident,Minor,No,No
+CLM01902,Unclear,Minor,No,No
 CLM01708,Multi-vehicle collision,Major,No,No
-CLM01881,Parked vehicle damage,Minor,No,No
+CLM01881,Unclear,Minor,No,No
 CLM01154,Vandalism,Major,No,No
-CLM01662,Single-vehicle accident,Minor,No,No
+CLM01662,Unclear,Minor,No,No
 CLM01427,Parked vehicle damage,Minor,No,No
 CLM00385,Parked vehicle damage,Minor,No,No
 CLM01759,Single-vehicle accident,Moderate,Yes,No
@@ -1735,7 +1735,7 @@ CLM00642,Multi-vehicle collision,Moderate,No,No
 CLM00002,Parked vehicle damage,Minor,No,No
 CLM00113,Single-vehicle accident,Minor,No,No
 CLM00699,Multi-vehicle collision,Moderate,No,No
-CLM01916,Vandalism,Major,No,No
+CLM01916,Vandalism,Moderate,No,No
 CLM00952,Multi-vehicle collision,Major,No,No
 CLM01649,Vandalism,Minor,No,No
 CLM01637,Multi-vehicle collision,Minor,No,No
@@ -1744,32 +1744,32 @@ CLM01411,Multi-vehicle collision,Major,No,No
 CLM01410,Parked vehicle damage,Minor,No,No
 CLM01534,Multi-vehicle collision,Major,No,No
 CLM01292,Single-vehicle accident,Major,No,No
-CLM01809,Parked vehicle damage,Major,No,No
+CLM01809,Parked vehicle damage,Moderate,No,No
 CLM00442,Single-vehicle accident,Minor,No,No
 CLM01521,Multi-vehicle collision,Moderate,No,No
-CLM01137,Single-vehicle accident,Major,No,No
-CLM01716,Multi-vehicle collision,Minor,No,No
-CLM01257,Single-vehicle accident,Minor,No,No
-CLM01864,Multi-vehicle collision,Minor,No,No
-CLM01632,Single-vehicle accident,Moderate,No,No
+CLM01137,Single-vehicle accident,Moderate,No,No
+CLM01716,Parked vehicle damage,Minor,No,No
+CLM01257,Multi-vehicle collision,Minor,No,No
+CLM01864,Parked vehicle damage,Minor,No,No
+CLM01632,Multi-vehicle collision,Moderate,No,No
 CLM01696,Multi-vehicle collision,Major,No,No
 CLM01398,Single-vehicle accident,Major,No,No
 CLM00664,Single-vehicle accident,Moderate,No,No
-CLM01836,Vandalism,Minor,Yes,No
+CLM01836,Vandalism,Moderate,Yes,No
 CLM01258,Vandalism,Minor,No,No
-CLM01774,Single-vehicle accident,Major,No,No
+CLM01774,Single-vehicle accident,Moderate,No,No
 CLM01701,Single-vehicle accident,Major,No,No
 CLM00318,Multi-vehicle collision,Major,No,No
-CLM00649,Vandalism,Major,No,No
+CLM00649,Vandalism,Moderate,No,No
 CLM01435,Multi-vehicle collision,Moderate,No,No
 CLM01480,Multi-vehicle collision,Minor,No,No
-CLM00710,Vandalism,Minor,No,No
+CLM00710,Vandalism,Moderate,No,No
 CLM01383,Multi-vehicle collision,Minor,No,No
 CLM01283,Parked vehicle damage,Moderate,No,No
 CLM00973,Parked vehicle damage,Minor,No,No
-CLM00628,Vandalism,Major,No,No
+CLM00628,Vandalism,Moderate,No,No
 CLM00633,Multi-vehicle collision,Moderate,No,No
-CLM01307,Single-vehicle accident,Minor,No,No
+CLM01307,Single-vehicle accident,Moderate,No,No
 CLM01401,Parked vehicle damage,Minor,No,No
 CLM01409,Single-vehicle accident,Major,No,No
 CLM01249,Multi-vehicle collision,Moderate,No,No
@@ -1777,21 +1777,21 @@ CLM01953,Multi-vehicle collision,Minor,No,No
 CLM01255,Multi-vehicle collision,Major,No,No
 CLM01497,Parked vehicle damage,Minor,No,No
 CLM01372,Parked vehicle damage,Minor,No,No
-CLM01530,Vandalism,Major,No,No
+CLM01530,Vandalism,Unclear,No,No
 CLM01664,Multi-vehicle collision,Major,No,No
-CLM01355,Single-vehicle accident,Minor,No,No
+CLM01355,Unclear,Minor,No,No
 CLM01926,Single-vehicle accident,Major,No,Yes
 CLM01901,Single-vehicle accident,Minor,No,No
 CLM01644,Vandalism,Minor,No,No
 CLM01849,Multi-vehicle collision,Moderate,No,Yes
-CLM00796,Vandalism,Minor,No,No
+CLM00796,Vandalism,Unclear,No,No
 CLM00646,Multi-vehicle collision,Moderate,No,No
-CLM01013,Vandalism,Minor,No,No
+CLM01013,Vandalism,Unclear,No,No
 CLM01840,Parked vehicle damage,Minor,No,No
 CLM00557,Parked vehicle damage,Minor,No,No
 CLM00682,Single-vehicle accident,Minor,No,No
 CLM00578,Multi-vehicle collision,Major,No,No
-CLM01110,Single-vehicle accident,Minor,No,Yes
+CLM01110,Unclear,Minor,No,Yes
 CLM01267,Single-vehicle accident,Minor,No,No
 CLM01723,Multi-vehicle collision,Major,No,No
 CLM01184,Single-vehicle accident,Major,No,No
@@ -1801,15 +1801,15 @@ CLM00541,Unclear,Unclear,Unclear,Unclear
 CLM01195,Multi-vehicle collision,Moderate,No,No
 CLM01679,Vandalism,Minor,No,No
 CLM00749,Multi-vehicle collision,Minor,No,Yes
-CLM01852,Single-vehicle accident,Minor,No,No
+CLM01852,Unclear,Minor,No,No
 CLM01431,Single-vehicle accident,Moderate,Yes,No
 CLM00485,Multi-vehicle collision,Major,No,No
-CLM01758,Parked vehicle damage,Minor,No,No
+CLM01758,Multi-vehicle collision,Minor,No,No
 CLM00096,Parked vehicle damage,Minor,No,No
 CLM01021,Multi-vehicle collision,Moderate,No,No
 CLM00564,Multi-vehicle collision,Moderate,No,No
-CLM01265,Multi-vehicle collision,Major,No,No
-CLM00743,Single-vehicle accident,Minor,No,No
+CLM01265,Parked vehicle damage,Moderate,No,No
+CLM00743,Vandalism,Minor,No,No
 CLM00864,Multi-vehicle collision,Moderate,No,No
 CLM01599,Multi-vehicle collision,Major,No,Yes
 CLM01715,Multi-vehicle collision,Major,No,No
@@ -1818,12 +1818,12 @@ CLM00892,Multi-vehicle collision,Major,No,No
 CLM01578,Multi-vehicle collision,Minor,No,No
 CLM01039,Multi-vehicle collision,Minor,No,No
 CLM00207,Parked vehicle damage,Minor,No,No
-CLM00393,Vandalism,Major,No,No
-CLM00795,Single-vehicle accident,Minor,No,No
+CLM00393,Vandalism,Minor,No,No
+CLM00795,Unclear,Minor,No,No
 CLM00871,Multi-vehicle collision,Moderate,No,No
 CLM00398,Single-vehicle accident,Minor,No,No
-CLM00767,Single-vehicle accident,Minor,No,No
-CLM01842,Single-vehicle accident,Minor,No,No
+CLM00767,Unclear,Minor,No,No
+CLM01842,Parked vehicle damage,Minor,No,No
 CLM01242,Multi-vehicle collision,Moderate,No,No
 CLM01029,Multi-vehicle collision,Major,No,No
 CLM01793,Single-vehicle accident,Moderate,No,No
@@ -1833,16 +1833,16 @@ CLM00613,Single-vehicle accident,Minor,No,No
 CLM01763,Single-vehicle accident,Moderate,No,No
 CLM00961,Parked vehicle damage,Minor,No,No
 CLM01571,Vandalism,Minor,No,No
-CLM00726,Parked vehicle damage,Major,No,No
-CLM00684,Single-vehicle accident,Minor,No,No
+CLM00726,Parked vehicle damage,Moderate,No,No
+CLM00684,Unclear,Minor,No,No
 CLM00099,Multi-vehicle collision,Major,No,No
-CLM00805,Multi-vehicle collision,Major,No,No
+CLM00805,Multi-vehicle collision,Moderate,No,No
 CLM01752,Multi-vehicle collision,Minor,Yes,No
-CLM01598,Vandalism,Minor,No,No
-CLM00407,Single-vehicle accident,Minor,No,No
+CLM01598,Vandalism,Unclear,No,No
+CLM00407,Vandalism,Minor,No,No
 CLM00503,Multi-vehicle collision,Moderate,No,No
 CLM01072,Single-vehicle accident,Minor,No,No
-CLM01057,Parked vehicle damage,Major,No,Yes
+CLM01057,Parked vehicle damage,Moderate,No,Yes
 CLM00930,Parked vehicle damage,Minor,No,No
 CLM00780,Single-vehicle accident,Moderate,No,No
 CLM00201,Parked vehicle damage,Minor,No,No
@@ -1850,20 +1850,20 @@ CLM00135,Multi-vehicle collision,Minor,No,No
 CLM01052,Multi-vehicle collision,Minor,No,No
 CLM00041,Vandalism,Major,No,No
 CLM01018,Multi-vehicle collision,Moderate,No,No
-CLM00231,Single-vehicle accident,Minor,No,No
+CLM00231,Multi-vehicle collision,Minor,No,No
 CLM01514,Single-vehicle accident,Moderate,No,No
 CLM01797,Multi-vehicle collision,Moderate,No,No
-CLM00379,Single-vehicle accident,Minor,No,No
+CLM00379,Multi-vehicle collision,Minor,No,No
 CLM00289,Multi-vehicle collision,Moderate,No,No
 CLM00419,Multi-vehicle collision,Minor,No,No
-CLM01699,Single-vehicle accident,Moderate,No,No
-CLM00392,Single-vehicle accident,Minor,No,No
+CLM01699,Multi-vehicle collision,Moderate,No,No
+CLM00392,Multi-vehicle collision,Minor,No,No
 CLM00593,Multi-vehicle collision,Moderate,No,No
 CLM01523,Parked vehicle damage,Minor,No,No
 CLM01163,Multi-vehicle collision,Moderate,No,No
 CLM01087,Single-vehicle accident,Minor,No,No
-CLM01496,Multi-vehicle collision,Major,No,No
-CLM00648,Single-vehicle accident,Major,No,No
+CLM01496,Multi-vehicle collision,Moderate,No,No
+CLM00648,Single-vehicle accident,Moderate,No,No
 CLM01153,Vandalism,Minor,No,No
 CLM01368,Multi-vehicle collision,Minor,No,No
 CLM00521,Vandalism,Minor,No,No
@@ -1872,61 +1872,61 @@ CLM00065,Single-vehicle accident,Moderate,No,No
 CLM01837,Vandalism,Minor,No,No
 CLM00015,Multi-vehicle collision,Moderate,No,No
 CLM01181,Multi-vehicle collision,Moderate,No,No
-CLM01065,Multi-vehicle collision,Major,No,No
+CLM01065,Single-vehicle accident,Major,No,No
 CLM00493,Multi-vehicle collision,Moderate,No,No
-CLM00380,Single-vehicle accident,Moderate,No,No
-CLM00188,Single-vehicle accident,Minor,No,No
-CLM00764,Parked vehicle damage,Minor,No,No
+CLM00380,Multi-vehicle collision,Moderate,No,No
+CLM00188,Parked vehicle damage,Minor,No,No
+CLM00764,Vandalism,Minor,No,No
 CLM00217,Multi-vehicle collision,Moderate,No,No
-CLM00792,Single-vehicle accident,Minor,Yes,No
+CLM00792,Unclear,Minor,Yes,No
 CLM01077,Multi-vehicle collision,Minor,No,No
-CLM00879,Multi-vehicle collision,Major,No,No
+CLM00879,Parked vehicle damage,Major,No,No
 CLM00338,Single-vehicle accident,Minor,No,No
 CLM01773,Single-vehicle accident,Moderate,No,No
 CLM00720,Multi-vehicle collision,Minor,No,No
-CLM01749,Vandalism,Minor,No,No
+CLM01749,Vandalism,Moderate,No,No
 CLM00296,Multi-vehicle collision,Minor,No,No
 CLM01726,Multi-vehicle collision,Minor,No,No
-CLM01017,Single-vehicle accident,Minor,No,No
+CLM01017,Unclear,Minor,No,No
 CLM01276,Multi-vehicle collision,Minor,No,No
 CLM01751,Multi-vehicle collision,Moderate,No,No
 CLM01486,Multi-vehicle collision,Major,Yes,No
 CLM00456,Vandalism,Minor,Yes,No
 CLM01997,Multi-vehicle collision,Moderate,No,No
-CLM00816,Multi-vehicle collision,Major,No,No
+CLM00816,Parked vehicle damage,Major,No,No
 CLM01887,Multi-vehicle collision,Minor,No,No
 CLM00270,Parked vehicle damage,Minor,No,No
 CLM00996,Multi-vehicle collision,Major,No,No
 CLM00202,Vandalism,Moderate,No,No
 CLM00162,Multi-vehicle collision,Minor,No,No
-CLM01580,Vandalism,Major,No,No
+CLM01580,Vandalism,Moderate,No,No
 CLM00730,Multi-vehicle collision,Moderate,No,No
 CLM00402,Multi-vehicle collision,Minor,No,No
 CLM00703,Single-vehicle accident,Minor,No,No
 CLM01501,Multi-vehicle collision,Moderate,No,No
 CLM01846,Multi-vehicle collision,Minor,No,No
-CLM01796,Single-vehicle accident,Minor,No,No
+CLM01796,Unclear,Minor,No,No
 CLM01130,Single-vehicle accident,Minor,No,No
 CLM00566,Vandalism,Minor,No,No
 CLM01414,Parked vehicle damage,Minor,No,No
 CLM01022,Single-vehicle accident,Major,No,No
-CLM01026,Multi-vehicle collision,Minor,No,No
-CLM01412,Single-vehicle accident,Minor,Yes,No
+CLM01026,Parked vehicle damage,Minor,No,No
+CLM01412,Unclear,Minor,Yes,No
 CLM01896,Multi-vehicle collision,Major,No,No
 CLM01586,Vandalism,Minor,No,No
 CLM01105,Multi-vehicle collision,Major,No,No
-CLM00206,Parked vehicle damage,Major,No,No
+CLM00206,Parked vehicle damage,Moderate,No,No
 CLM00035,Single-vehicle accident,Moderate,No,No
 CLM00776,Single-vehicle accident,Major,No,No
 CLM00509,Vandalism,Minor,No,No
-CLM01452,Single-vehicle accident,Minor,No,No
-CLM01479,Single-vehicle accident,Minor,No,No
+CLM01452,Unclear,Minor,No,No
+CLM01479,Unclear,Minor,No,No
 CLM01971,Multi-vehicle collision,Minor,No,No
 CLM01391,Multi-vehicle collision,Minor,No,No
-CLM00092,Single-vehicle accident,Minor,No,No
-CLM01364,Multi-vehicle collision,Moderate,No,No
+CLM00092,Multi-vehicle collision,Minor,No,No
+CLM01364,Single-vehicle accident,Moderate,No,No
 CLM00898,Parked vehicle damage,Moderate,No,No
-CLM00565,Single-vehicle accident,Minor,No,No
+CLM00565,Unclear,Minor,No,No
 CLM01370,Single-vehicle accident,Moderate,No,No
 CLM00777,Vandalism,Minor,No,No
 CLM00242,Single-vehicle accident,Minor,No,No
@@ -1940,45 +1940,45 @@ CLM00841,Multi-vehicle collision,Moderate,No,No
 CLM00021,Multi-vehicle collision,Major,No,No
 CLM00647,Single-vehicle accident,Minor,No,No
 CLM01843,Parked vehicle damage,Minor,No,No
-CLM01509,Multi-vehicle collision,Minor,No,No
+CLM01509,Multi-vehicle collision,Moderate,No,No
 CLM01155,Multi-vehicle collision,Moderate,No,No
-CLM01529,Single-vehicle accident,Minor,No,Yes
-CLM00832,Multi-vehicle collision,Minor,No,No
+CLM01529,Vandalism,Minor,No,Yes
+CLM00832,Parked vehicle damage,Minor,No,No
 CLM01268,Multi-vehicle collision,Major,No,No
 CLM01591,Multi-vehicle collision,Major,No,No
 CLM01900,Multi-vehicle collision,Major,No,No
 CLM00563,Parked vehicle damage,Minor,No,No
 CLM01952,Parked vehicle damage,Minor,No,No
-CLM00687,Multi-vehicle collision,Major,No,No
-CLM00958,Single-vehicle accident,Minor,No,No
+CLM00687,Multi-vehicle collision,Moderate,No,No
+CLM00958,Multi-vehicle collision,Minor,No,No
 CLM00190,Multi-vehicle collision,Minor,No,No
 CLM01807,Parked vehicle damage,Minor,No,No
 CLM00976,Multi-vehicle collision,Major,No,No
 CLM00700,Multi-vehicle collision,Moderate,No,No
 CLM01500,Multi-vehicle collision,Major,No,No
-CLM01706,Parked vehicle damage,Minor,No,No
+CLM01706,Vandalism,Minor,No,No
 CLM00511,Multi-vehicle collision,Minor,No,No
-CLM01083,Multi-vehicle collision,Major,No,No
+CLM01083,Multi-vehicle collision,Moderate,No,No
 CLM00475,Multi-vehicle collision,Minor,No,No
-CLM01585,Single-vehicle accident,Minor,No,No
-CLM00857,Single-vehicle accident,Minor,No,No
+CLM01585,Unclear,Minor,No,No
+CLM00857,Parked vehicle damage,Minor,No,No
 CLM00748,Multi-vehicle collision,Moderate,No,No
 CLM00253,Single-vehicle accident,Moderate,No,No
-CLM00022,Parked vehicle damage,Minor,No,No
+CLM00022,Unclear,Minor,No,No
 CLM01338,Unclear,Unclear,Unclear,Unclear
-CLM00460,Parked vehicle damage,Minor,No,No
+CLM00460,Vandalism,Minor,No,No
 CLM01185,Multi-vehicle collision,Moderate,No,No
 CLM00277,Single-vehicle accident,Moderate,No,No
 CLM00956,Multi-vehicle collision,Moderate,No,No
-CLM01216,Parked vehicle damage,Minor,No,No
+CLM01216,Single-vehicle accident,Minor,No,No
 CLM00386,Single-vehicle accident,Minor,No,No
-CLM00806,Single-vehicle accident,Minor,No,No
+CLM00806,Unclear,Minor,No,No
 CLM01438,Multi-vehicle collision,Minor,No,No
 CLM01516,Single-vehicle accident,Major,No,No
 CLM00344,Single-vehicle accident,Moderate,No,No
 CLM00770,Multi-vehicle collision,Moderate,No,No
 CLM01333,Multi-vehicle collision,Moderate,No,No
-CLM01686,Single-vehicle accident,Minor,No,No
+CLM01686,Parked vehicle damage,Minor,No,No
 CLM00131,Single-vehicle accident,Moderate,No,No
 CLM01688,Multi-vehicle collision,Moderate,No,No
 CLM00872,Single-vehicle accident,Minor,No,No
@@ -1987,15 +1987,15 @@ CLM01397,Single-vehicle accident,Moderate,No,No
 CLM00088,Multi-vehicle collision,Moderate,No,No
 CLM01483,Multi-vehicle collision,Moderate,No,No
 CLM00331,Parked vehicle damage,Minor,No,No
-CLM01239,Multi-vehicle collision,Major,No,No
+CLM01239,Multi-vehicle collision,Moderate,No,No
 CLM00467,Multi-vehicle collision,Moderate,No,No
 CLM00122,Multi-vehicle collision,Minor,No,No
 CLM01639,Multi-vehicle collision,Moderate,No,No
-CLM01045,Vandalism,Moderate,No,Yes
+CLM01045,Vandalism,Unclear,No,Yes
 CLM01725,Vandalism,Minor,No,Yes
-CLM01096,Single-vehicle accident,Minor,No,No
+CLM01096,Vandalism,Minor,No,No
 CLM01131,Single-vehicle accident,Moderate,No,No
-CLM01295,Single-vehicle accident,Minor,No,No
+CLM01295,Unclear,Minor,No,No
 CLM00861,Vandalism,Major,No,Yes
 CLM01460,Vandalism,Minor,No,Yes
 CLM01127,Single-vehicle accident,Moderate,No,No
