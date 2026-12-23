@@ -81,3 +81,7 @@ For each claim, return:
    - "Unclear": Borderline text where completeness cannot be determined.
 
 Return one result per input claim_id in the exact schema.
+
+## Incident checks after Qwen
+
+On every run, Section 3.4 checks the description for deliberate damage, an already parked claimant, fixed objects or road hazards, and contact with another road user. Vandalism without supporting evidence becomes Unclear unless another cause is established. Otherwise the model decision is retained. The original checkpoint is preserved. See incident_result in Notebook 03 for the exact patterns and priority. The declaration and fraud label are excluded.
