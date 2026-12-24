@@ -1,0 +1,5 @@
+feature,agreement_pct,kappa,errors,human_unclear
+ai_incident_type,86.0,0.8020361990950227,14,1
+ai_damage_severity,85.0,0.7503744383424863,15,1
+ai_temporal_inconsistency,97.0,0.7864768683274022,3,1
+ai_missing_details,97.0,0.3939393939393939,3,1
