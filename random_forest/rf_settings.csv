@@ -1,3 +1,0 @@
-feature_set,predictors,candidate,max_depth,min_samples_leaf,min_samples_split,max_features,class_weight,cv_mean,cv_sd,shortlisted,baseline,selected,train_pr_auc,val_pr_auc,val_roc_auc,n_estimators,seed,threshold,validation_review_cap,sklearn
-structured,32,2,,10,2,sqrt,balanced,0.2799620352907963,0.055152413703859565,True,True,True,0.9495318298255959,0.27306236145631246,0.6875,300,42,0.544189098544107,0.1,1.8.0
-ai,47,1,,1,2,sqrt,balanced,0.33867834982896794,0.07967446753499968,True,True,True,1.0,0.26960178086179754,0.7339221014492754,300,42,0.21666666666666667,0.1,1.8.0

@@ -47,9 +47,9 @@ For preprocessing, use [ai_features.csv](data/ai_features/ai_features.csv). It c
 | Structured (32 predictors) | `structured_tree.csv` | [random_forest_structured.csv](results/predictions/random_forest_structured.csv) |
 | With narrative features (47 predictors) | `ai_tree.csv` | [random_forest_ai.csv](results/predictions/random_forest_ai.csv) |
 
-The notebook uses exactly 32 structured predictors and 47 with text. It adds no local predictors. Five-fold stratified cross-validation screens 12 settings per feature set using 100 trees. The best candidate and earlier baseline settings are refitted with 300 trees and seed 42. Validation average precision selects the model. Thresholds maximise validation F1 under a provisional limit of 30 reviews out of 300 and remain fixed for testing.
+The two models use the 32 and 47 shared predictors directly. Repeated stratified cross-validation screens 67 configurations per feature set, including the earlier reference settings. Candidates include pooled forests and separate forests fitted by the existing reported severity level. No claim-to-value ratios or extra columns are used.
 
-The notebook also checks stability and learning curves across 25 training splits. These checks reuse training data and do not alter the exported predictions. The test set has been examined in earlier development, so the results are exploratory.
+Eight finalists per feature set are compared by validation average precision. New finalists average five seeds, while the reference forest keeps its original seed. Validation F1 determines the cutoff under a provisional limit of 30 reviews. Test results are retrospective because the same holdout was viewed earlier. Training diagnostics use 25 paired splits and do not modify predictions.
 
 The [Random Forest results folder](results/random_forest/) contains the search results, selected settings, metrics, permutation importance, comparison plot and two validation files. Use only the two test prediction files linked above for the final comparison.
 
