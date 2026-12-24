@@ -47,7 +47,9 @@ For preprocessing, use [ai_features.csv](data/ai_features/ai_features.csv). It c
 | Structured (32 predictors) | `structured_tree.csv` | [random_forest_structured.csv](results/predictions/random_forest_structured.csv) |
 | With narrative features (47 predictors) | `ai_tree.csv` | [random_forest_ai.csv](results/predictions/random_forest_ai.csv) |
 
-Each forest uses 300 trees and seed 42. For each feature set, the notebook ranks 12 configurations by validation average precision. It then maximises validation F1 under a provisional limit of 30 reviews out of 300 and applies the selected threshold unchanged to the test set.
+The notebook uses exactly 32 structured predictors and 47 with text. It adds no local predictors. Five-fold stratified cross-validation screens 12 settings per feature set using 100 trees. The best candidate and earlier baseline settings are refitted with 300 trees and seed 42. Validation average precision selects the model. Thresholds maximise validation F1 under a provisional limit of 30 reviews out of 300 and remain fixed for testing.
+
+The notebook also checks stability and learning curves across 25 training splits. These checks reuse training data and do not alter the exported predictions. The test set has been examined in earlier development, so the results are exploratory.
 
 The [Random Forest results folder](results/random_forest/) contains the search results, selected settings, metrics, permutation importance, comparison plot and two validation files. Use only the two test prediction files linked above for the final comparison.
 
