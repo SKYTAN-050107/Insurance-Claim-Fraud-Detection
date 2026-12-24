@@ -1,0 +1,3 @@
+model,feature_set,max_depth,min_samples_leaf,class_weight,train_pr_auc,val_pr_auc,val_roc_auc,threshold,review_cap,seed,sklearn
+decision_tree,structured,6,5,None,0.577316864803664,0.17873773601243398,0.6024305555555556,1.0,0.1,42,1.6.1
+decision_tree,ai,6,5,None,0.5885843403337424,0.17590873880107458,0.6039402173913044,0.375,0.1,42,1.6.1
