@@ -10,25 +10,46 @@ Our project aims to predict whether a Malaysian motor insurance claim is fraudul
 |---|---|---|---|---|
 | Member 1 (repo lead) | Decision Tree, Logistic Regression | Define fraud, simulate the claims and their incident descriptions, validate the data, audit GitHub contributions | `01_simulation`, `05_dt_lr` | Raw, clean and pilot CSVs, description prompt, data dictionary, 4 prediction files |
 | Member 2 | MLP | Clean the data, run EDA, create the fixed split and preprocessing, integrate the final notebook | `02_cleaning_eda`, `04_preprocessing`, `06_mlp` | Cleaned CSV, split IDs, model-ready inputs, 2 prediction files |
-| Member 3 | Random Forest | Extract AI features from incident descriptions and validate them, write the AI disclosure, assemble the video | `03_ai_features`, `07_random_forest` | AI feature CSV, validation sample, prompts, 2 prediction files |
+| Member 3 | Random Forest | Extract AI features from incident descriptions and validate them, write the AI disclosure, assemble the video | `03_ai_features`, `07_random_forest` | AI feature CSV, validation sample, agreement scores, prompts, 2 prediction files and Random Forest results |
 | Member 4 | XGBoost | Share the evaluation code, compare all ten runs, explain the selected model, assemble the report | `08_xgboost`, `09_evaluation` | Comparison table, plots, interpretation, final report |
 
 Each member also writes their own report section, records about a quarter of the presentation and reviews another member's pull request (M1 reviews M2, M2 reviews M3, M3 reviews M4, M4 reviews M1).
 
 ## Notebook pipeline
 
-Each notebook reads the outputs of the notebooks before it and writes its own outputs for the next ones. Every notebook's first cell lists its inputs and outputs.
+After preprocessing, the model notebooks (05–08) can run independently. Evaluation uses their test predictions.
 
 | # | Notebook | Owner | Reads | Writes |
 |---|---|---|---|---|
 | 01 | simulation | M1 | `data/descriptions/` (from ChatGPT, see below) | `data/raw/claims_raw.csv`, `data/clean/claims_clean.csv`, `data/internal/claims_internal.csv`, `data/internal/briefs/`, `data/pilot/claims_pilot_100.csv` |
-| 02 | cleaning_eda | M2 | `claims_raw.csv` | `data/claims_cleaned.csv`, `data/split_ids.csv` (claim_id, train/val/test) |
-| 03 | ai_features | M3 | `claim_id` and `incident_description` columns of `claims_cleaned.csv` | `data/ai_features.csv` (claim_id + 4 features) |
+| 02 | cleaning_eda | M2 | `data/raw/claims_raw.csv` | `data/interim/claims_cleaned.csv`, `data/interim/split_ids.csv` (claim_id, train/val/test) |
+| 03 | ai_features | M3 | `data/interim/claims_cleaned.csv` and `data/interim/split_ids.csv` | `data/ai_features/ai_features.csv` (claim ID and four features), validation files in `data/interim/` |
 | 04 | preprocessing | M2 | outputs of 02 and 03 | `data/model_input/{structured,ai}_{tree,scaled}.csv` |
 | 05–08 | dt_lr, mlp, random_forest, xgboost | M1, M2, M3, M4 | `data/model_input/` | `results/predictions/<model>_<featureset>.csv` |
 | 09 | evaluation | M4 | `results/predictions/` | `results/comparison.csv`, plots |
 
 Every prediction file has the same columns: `claim_id, y_true, fraud_probability, predicted_label`. Each model notebook also reports its settings and validation scores to Member 4.
+
+### Narrative features and validation
+
+For preprocessing, use [ai_features.csv](data/ai_features/ai_features.csv). It contains one row per claim. Qwen2.5-3B-Instruct classifies incident type and damage severity. Gemini 2.5 Flash checks for timing conflicts and missing details. Only the initial description supplies evidence for these labels. Missing descriptions receive `Unclear` for all four features.
+
+- [Extraction prompts](prompts/extraction_prompts.md) document the categories and decision rules.
+- [Human annotations](data/interim/ai_validation_sample_100_completed.csv) cover 100 sampled claims. [Agreement results](data/interim/agreement.csv) report agreement and Cohen’s kappa for each feature.
+- By default, rerunning extraction stages a candidate file at `data/interim/ai-feature/ai_features.csv`. Check it before setting `UPDATE_TEAM_FILES = True` to publish the shared file. Existing model inputs can be used without rerunning extraction.
+
+### Random Forest
+
+[Run the Random Forest notebook](notebooks/07_random_forest.ipynb) after preprocessing. It uses the fixed split of 1,400 training, 300 validation and 300 test claims.
+
+| Feature set | Input under `data/model_input/` | Test predictions for evaluation |
+|---|---|---|
+| Structured (32 predictors) | `structured_tree.csv` | [random_forest_structured.csv](results/predictions/random_forest_structured.csv) |
+| With narrative features (47 predictors) | `ai_tree.csv` | [random_forest_ai.csv](results/predictions/random_forest_ai.csv) |
+
+Each forest uses 300 trees and seed 42. For each feature set, the notebook ranks 12 configurations by validation average precision. It then maximises validation F1 under a provisional limit of 30 reviews out of 300 and applies the selected threshold unchanged to the test set.
+
+The [Random Forest results folder](results/random_forest/) contains the search results, selected settings, metrics, permutation importance, comparison plot and two validation files. Use only the two test prediction files linked above for the final comparison.
 
 ## Repository structure
 
@@ -38,9 +59,12 @@ insurance-claim-fraud/
 ├─ notebooks/        01_simulation.ipynb … 09_evaluation.ipynb
 ├─ data/
 │  ├─ raw/  clean/  pilot/  internal/  descriptions/  model_input/
-│  └─ claims_cleaned.csv, split_ids.csv, ai_features.csv
+│  ├─ interim/        claims_cleaned.csv, split_ids.csv and validation files
+│  └─ ai_features/    ai_features.csv
 ├─ prompts/          LLM/SLM prompts and model names
-└─ results/          predictions/, comparison table, plots
+└─ results/
+   ├─ predictions/    test predictions for evaluation
+   └─ decision_tree/  logistic_regression/  random_forest/  (model results)
 ```
 
 ## How we collaborate
@@ -52,7 +76,7 @@ insurance-claim-fraud/
 - Each member edits only their own notebooks and writes only their own output files. Never overwrite another member's files.
 
 ### Official record: GitHub
-- `main` is protected. Each member works on their own branch: `m1-simulation`, `m2-eda`, `m3-ai-features`, `m4-evaluation`.
+- `main` is protected. Each member works on a separate branch for their task. The AI feature and Random Forest branches are `m3-ai-features` and `m3-random-forest`, respectively.
 - After a working stage, upload the notebook (run, with its outputs) and the output files it produced to your branch. In Colab, File → Save a copy in GitHub commits the notebook. Upload the CSVs on GitHub with Add file → Upload files.
 - Open a pull request into `main`. Your assigned reviewer comments before it is merged.
 - Each member makes at least 6 meaningful commits between Weeks 5 and 13. Write commit messages that say what changed, e.g. `Add fraud scenario assignment and leakage check`.
@@ -88,3 +112,4 @@ The dataset is generated by **conditional probability simulation**, following th
 ## AI usage
 
 - Member 1: Claude assists in code writing in notebook 01. The description prompt for textual attributes is enhanced by claude. ChatGPT act as the GenAI for generation of the incident descriptions.
+- Member 3: Qwen2.5-3B-Instruct and Gemini 2.5 Flash extracted narrative features. ChatGPT assisted with coding, debugging, verification, report drafting and README edits. A human reviewer independently labelled the validation sample.
