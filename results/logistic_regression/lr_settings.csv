@@ -1,0 +1,3 @@
+model,feature_set,class_weight,train_pr_auc,val_pr_auc,val_roc_auc,threshold,review_cap,seed,sklearn,C
+logistic_regression,structured,None,0.453976271873192,0.3041230553796783,0.7410929951690822,0.17782092363237942,0.1,42,1.6.1,1
+logistic_regression,ai,None,0.5405786183608758,0.29230262794664863,0.7531702898550724,0.1842550185424041,0.1,42,1.6.1,100
