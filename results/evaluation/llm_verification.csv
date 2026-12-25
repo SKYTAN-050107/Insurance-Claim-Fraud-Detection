@@ -1,0 +1,11 @@
+LLM-Assisted Statement,Verified
+Four models improved in PR-AUC,True
+All five models improved in recall,True
+All five models improved in F1-score,True
+AI-enhanced XGBoost detected 9 fraudulent claims,True
+AI-enhanced XGBoost required 30 investigations,True
+AI-enhanced MLP detected 9 fraudulent claims,True
+AI-enhanced MLP required 36 investigations,True
+Claim amount has the largest absolute numerical coefficient,True
+Selected model incorrectly flagged 25 genuine claims,True
+Selected model missed 19 fraudulent claims,True
