@@ -1,0 +1,3 @@
+Feature Set,Selected Configuration,n_estimators,max_depth,learning_rate,min_child_weight,reg_lambda,scale_pos_weight,Validation PR-AUC,Validation ROC-AUC,Seed,Threshold,Review Capacity
+Structured,Candidate 77,40,3,0.05,5,5.0,1.0,0.2068494365415092,0.6486262077294687,42,0.20844819,0.1
+AI-enhanced,Initial,100,3,0.05,1,1.0,1.0,0.22066051875045872,0.7155797101449275,42,0.13949466,0.1
