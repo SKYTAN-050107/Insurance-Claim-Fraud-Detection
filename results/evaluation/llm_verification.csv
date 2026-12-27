@@ -9,3 +9,5 @@ AI-enhanced MLP required 36 investigations,True
 Claim amount has the largest absolute numerical coefficient,True
 Selected model incorrectly flagged 25 genuine claims,True
 Selected model missed 19 fraudulent claims,True
+Only one model improved validation PR-AUC,True
+XGBoost improved validation PR-AUC,True
